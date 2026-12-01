@@ -1090,6 +1090,7 @@
         "org"
       ],
       "sources": [
+        "sources/conversations/2026-12-01--org--dejan-spotlight-published.md",
         "sources/conversations/2026-12-01--org--dejan-spotlight-approved.md",
         "sources/conversations/2026-12-01--org--dejan-spotlight-no-essay-paragraph.md",
         "sources/conversations/2026-12-01--org--dejan-spotlight-fuller-text.md",
@@ -1224,7 +1225,7 @@
         "sources/web/speakers/wearedevelopers-predrag-radenkovic-2026-10-23.md",
         "sources/web/supporters/codeplain-logo-and-site-2026-10-23.md"
       ],
-      "tokens": 12513
+      "tokens": 12592
     },
     {
       "path": "org/outreach/drumbeat-2027-apr-jun.md",
@@ -1357,12 +1358,13 @@
       "title": "The drumbeat: the weekly posts, from launch to June 2027",
       "kind": "reference",
       "status": "draft",
-      "updated": "2026-11-28",
+      "updated": "2026-12-01",
       "confidence": "medium",
       "affects": [
         "org"
       ],
       "sources": [
+        "sources/conversations/2026-12-01--org--dejan-spotlight-published.md",
         "sources/conversations/2026-11-28--org--58-places-rewritten-and-published.md",
         "sources/conversations/2026-11-24--org--carmine-spotlight-published.md",
         "sources/conversations/2026-11-23--org--correct-the-calendar-row.md",
@@ -1398,7 +1400,7 @@
         "sources/conversations/2026-10-12--org--registration-on-luma.md",
         "sources/web/images/food-photos-chosen-2026-10-13.md"
       ],
-      "tokens": 3006
+      "tokens": 3007
     },
     {
       "path": "org/outreach/ipi-proposal.md",
