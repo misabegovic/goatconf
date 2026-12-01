@@ -985,3 +985,6 @@ Append-only. Newest entries at the bottom. One line per operation:
 2026-11-28 merge — PR #326: drumbeat: "58 places to run yours" went on LinkedIn too
    diff: 4 files, +21/-3
    restricted-paths: false
+2026-12-01 merge — PR #327: drumbeat: Dejan Menges's spotlight takes a fuller LinkedIn text, approved
+   diff: 13 files, +173/-16
+   restricted-paths: false
