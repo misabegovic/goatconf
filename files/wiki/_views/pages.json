@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28",
+  "generated": "2026-12-01",
   "home_sections": [
     {
       "anchor": "what-changed",
@@ -1084,12 +1084,16 @@
       "title": "The drumbeat, October to December 2026",
       "kind": "reference",
       "status": "draft",
-      "updated": "2026-11-28",
+      "updated": "2026-12-01",
       "confidence": "medium",
       "affects": [
         "org"
       ],
       "sources": [
+        "sources/conversations/2026-12-01--org--dejan-spotlight-approved.md",
+        "sources/conversations/2026-12-01--org--dejan-spotlight-no-essay-paragraph.md",
+        "sources/conversations/2026-12-01--org--dejan-spotlight-fuller-text.md",
+        "sources/conversations/2026-12-01--org--dejan-spotlight-two-phrases.md",
         "sources/conversations/2026-11-28--org--58-places-on-linkedin-too.md",
         "sources/conversations/2026-11-28--org--58-places-rewritten-and-published.md",
         "sources/conversations/2026-11-22--org--hosts-need-not-pay-for-everything.md",
@@ -1220,7 +1224,7 @@
         "sources/web/speakers/wearedevelopers-predrag-radenkovic-2026-10-23.md",
         "sources/web/supporters/codeplain-logo-and-site-2026-10-23.md"
       ],
-      "tokens": 12102
+      "tokens": 12513
     },
     {
       "path": "org/outreach/drumbeat-2027-apr-jun.md",
