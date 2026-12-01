@@ -7,6 +7,7 @@ confidence: medium
 affects:
   - org
 sources:
+  - sources/conversations/2026-12-01--org--dejan-spotlight-no-essay-paragraph.md
   - sources/conversations/2026-12-01--org--dejan-spotlight-fuller-text.md
   - sources/conversations/2026-12-01--org--dejan-spotlight-two-phrases.md
   - sources/conversations/2026-11-28--org--58-places-on-linkedin-too.md
@@ -425,15 +426,13 @@ The posts in the order they go out. The calendar, the rules and what to do when 
 
 ### Tue 1 Dec 2026, Tuesday: Speaker: Dejan Menges
 
-- **State:** drafted, rewritten on Tuesday 24 November 2026 as an excited introduction, as Carmine Paolino's was, with a short text written for X on its own; approved by the organiser that day (sources: sources/conversations/2026-11-24--org--improve-the-speaker-posts.md, sources/conversations/2026-11-24--org--speaker-posts-approved.md). On Tuesday 1 December 2026 two phrases of the LinkedIn text changed with the organiser's approval, "gives" to "presents" and "tells what it took [...], the approaches that failed included" to "shares what it took [...], including the approaches that failed" (source: sources/conversations/2026-12-01--org--dejan-spotlight-two-phrases.md). Asked the same day whether a better post could be written, the organiser was shown the fuller LinkedIn text below, which opens on the title of one of his essays, says what he does at Vinted and what Enola is for, and adds a detail from his proposal, and asked for "the sums up part" after the essay title to go; the text is taken as the organiser's choice, though not approved in so many words. The short text is unchanged, having no room for more (source: sources/conversations/2026-12-01--org--dejan-spotlight-fuller-text.md)
+- **State:** drafted, rewritten on Tuesday 24 November 2026 as an excited introduction, as Carmine Paolino's was, with a short text written for X on its own; approved by the organiser that day (sources: sources/conversations/2026-11-24--org--improve-the-speaker-posts.md, sources/conversations/2026-11-24--org--speaker-posts-approved.md). On Tuesday 1 December 2026 two phrases of the LinkedIn text changed with the organiser's approval, "gives" to "presents" and "tells what it took [...], the approaches that failed included" to "shares what it took [...], including the approaches that failed" (source: sources/conversations/2026-12-01--org--dejan-spotlight-two-phrases.md). Asked the same day whether a better post could be written, the organiser was shown a fuller LinkedIn text, which says what he does at Vinted and what Enola is for and adds a detail from his proposal, and asked for its second paragraph, which opened on the title of one of his essays, to go whole; the text below is taken as the organiser's choice, though not approved in so many words. The short text is unchanged, having no room for more (sources: sources/conversations/2026-12-01--org--dejan-spotlight-fuller-text.md, sources/conversations/2026-12-01--org--dejan-spotlight-no-essay-paragraph.md)
 - **Image:** [`speaker-dejan-menges-announce-square.png`](https://goatconf.com/share/speaker-dejan-menges-announce-square.png) (LinkedIn, Mastodon), [`speaker-dejan-menges-announce-wide.png`](https://goatconf.com/share/speaker-dejan-menges-announce-wide.png) (X, Bluesky)
 - **Tag:** Dejan Menges and Vinted; on X he is @djn_mngs, tagged on the image so the text keeps its length (source: sources/web/speakers/menges-dev-2026-10-14.md)
 - **Before posting:** Moved from Tuesday 24 November (a week back, after Roy Tomeij's spotlight moved; source: sources/conversations/2026-11-14--org--roy-moves-to-17-november.md). When it goes, send the speaker their own "I'm speaking" card (speaker-dejan-menges-square.png and -wide.png) and ask them to share it (source: sources/conversations/2026-11-02--org--speakers-one-by-one.md).
 - **LinkedIn:**
 
   > Dejan Menges is coming to Tuzla!
-  >
-  > "When code gets cheaper, architecture gets more expensive." That is the title of one of Dejan's essays.
   >
   > He is a staff engineer at Vinted, where he has been turning a successful monolith into a platform that serves users across continents, with more than twenty-five years of distributed systems behind him. He is also the author of Enola, the open-source tool that maps a codebase into a graph, so developers, coding agents and CI can catch architectural regressions before they are committed.
   >
@@ -454,7 +453,7 @@ The posts in the order they go out. The calendar, the rules and what to do when 
   > Meet him in Tuzla, 3 to 5 June 2027. Free to attend.
   > goatconf.com/speaker-dejan-menges
 
-  Sources: sources/conversations/2026-12-01--org--dejan-spotlight-fuller-text.md, sources/conversations/2026-12-01--org--dejan-spotlight-two-phrases.md, sources/conversations/2026-11-24--org--improve-the-speaker-posts.md, sources/web/speakers/five-speakers-for-their-spotlights-2026-11-24.md, sources/web/speakers/menges-dev-2026-10-14.md, sources/cfp/2026-10-17--dejan-menges--teaching-twenty-languages.md, sources/conversations/2026-10-17--org--dejan-photo-and-role.md, sources/conversations/2026-10-14--org--speakers-before-sessions.md.
+  Sources: sources/conversations/2026-12-01--org--dejan-spotlight-no-essay-paragraph.md, sources/conversations/2026-12-01--org--dejan-spotlight-fuller-text.md, sources/conversations/2026-12-01--org--dejan-spotlight-two-phrases.md, sources/conversations/2026-11-24--org--improve-the-speaker-posts.md, sources/web/speakers/five-speakers-for-their-spotlights-2026-11-24.md, sources/web/speakers/menges-dev-2026-10-14.md, sources/cfp/2026-10-17--dejan-menges--teaching-twenty-languages.md, sources/conversations/2026-10-17--org--dejan-photo-and-role.md, sources/conversations/2026-10-14--org--speakers-before-sessions.md.
 
 ### Sat 5 Dec 2026, week 8: Thank you, IPI Academy
 

@@ -1090,6 +1090,7 @@
         "org"
       ],
       "sources": [
+        "sources/conversations/2026-12-01--org--dejan-spotlight-no-essay-paragraph.md",
         "sources/conversations/2026-12-01--org--dejan-spotlight-fuller-text.md",
         "sources/conversations/2026-12-01--org--dejan-spotlight-two-phrases.md",
         "sources/conversations/2026-11-28--org--58-places-on-linkedin-too.md",
@@ -1222,7 +1223,7 @@
         "sources/web/speakers/wearedevelopers-predrag-radenkovic-2026-10-23.md",
         "sources/web/supporters/codeplain-logo-and-site-2026-10-23.md"
       ],
-      "tokens": 12478
+      "tokens": 12487
     },
     {
       "path": "org/outreach/drumbeat-2027-apr-jun.md",
