@@ -2,11 +2,12 @@
 title: "The drumbeat, October to December 2026"
 kind: reference
 status: draft
-updated: 2026-11-28
+updated: 2026-12-01
 confidence: medium
 affects:
   - org
 sources:
+  - sources/conversations/2026-12-01--org--dejan-spotlight-two-phrases.md
   - sources/conversations/2026-11-28--org--58-places-on-linkedin-too.md
   - sources/conversations/2026-11-28--org--58-places-rewritten-and-published.md
   - sources/conversations/2026-11-22--org--hosts-need-not-pay-for-everything.md
@@ -423,9 +424,9 @@ The posts in the order they go out. The calendar, the rules and what to do when 
 
 ### Tue 1 Dec 2026, Tuesday: Speaker: Dejan Menges
 
-- **State:** drafted, rewritten on Tuesday 24 November 2026 as an excited introduction, as Carmine Paolino's was, with a short text written for X on its own; approved by the organiser that day (sources: sources/conversations/2026-11-24--org--improve-the-speaker-posts.md, sources/conversations/2026-11-24--org--speaker-posts-approved.md)
+- **State:** drafted, rewritten on Tuesday 24 November 2026 as an excited introduction, as Carmine Paolino's was, with a short text written for X on its own; approved by the organiser that day (sources: sources/conversations/2026-11-24--org--improve-the-speaker-posts.md, sources/conversations/2026-11-24--org--speaker-posts-approved.md). On Tuesday 1 December 2026 two phrases of the LinkedIn text changed with the organiser's approval, "gives" to "presents" and "tells what it took [...], the approaches that failed included" to "shares what it took [...], including the approaches that failed"; a fuller rewrite offered that day is not yet answered (source: sources/conversations/2026-12-01--org--dejan-spotlight-two-phrases.md)
 - **Image:** [`speaker-dejan-menges-announce-square.png`](https://goatconf.com/share/speaker-dejan-menges-announce-square.png) (LinkedIn, Mastodon), [`speaker-dejan-menges-announce-wide.png`](https://goatconf.com/share/speaker-dejan-menges-announce-wide.png) (X, Bluesky)
-- **Tag:** Dejan Menges and Vinted
+- **Tag:** Dejan Menges and Vinted; on X he is @djn_mngs, tagged on the image so the text keeps its length (source: sources/web/speakers/menges-dev-2026-10-14.md)
 - **Before posting:** Moved from Tuesday 24 November (a week back, after Roy Tomeij's spotlight moved; source: sources/conversations/2026-11-14--org--roy-moves-to-17-november.md). When it goes, send the speaker their own "I'm speaking" card (speaker-dejan-menges-square.png and -wide.png) and ask them to share it (source: sources/conversations/2026-11-02--org--speakers-one-by-one.md).
 - **LinkedIn:**
 
@@ -433,7 +434,7 @@ The posts in the order they go out. The calendar, the rules and what to do when 
   >
   > Meet a staff engineer at Vinted with more than twenty-five years of designing distributed systems, and the author of Enola, the open-source tool that maps a codebase into a graph that developers, coding agents and CI can query.
   >
-  > At GoatConf he gives Teaching Twenty Languages to Describe One System. A Go backend, a TypeScript frontend, a mobile app, Terraform modules and API specifications are one system to us, and unrelated files to most tools. Dejan tells what it took to give them one shared vocabulary in Enola, the approaches that failed included.
+  > At GoatConf he presents Teaching Twenty Languages to Describe One System. A Go backend, a TypeScript frontend, a mobile app, Terraform modules and API specifications are one system to us, and unrelated files to most tools. Dejan shares what it took to give them one shared vocabulary in Enola, including the approaches that failed.
   >
   > If you work with a real-life codebase, this hour is for you, and you need no knowledge of Enola or graph databases to follow it. We can't wait!
   >
@@ -441,7 +442,7 @@ The posts in the order they go out. The calendar, the rules and what to do when 
   > Dejan's profile: goatconf.com/speaker-dejan-menges
   > Register: goatconf.com/register
 
-- **Short** (279 characters), written for X:
+- **Short** (279 characters, 269 as X counts them), written for X:
 
   > Dejan Menges is coming to GoatConf!
   >
@@ -450,7 +451,7 @@ The posts in the order they go out. The calendar, the rules and what to do when 
   > Meet him in Tuzla, 3 to 5 June 2027. Free to attend.
   > goatconf.com/speaker-dejan-menges
 
-  Sources: sources/conversations/2026-11-24--org--improve-the-speaker-posts.md, sources/web/speakers/five-speakers-for-their-spotlights-2026-11-24.md, sources/web/speakers/menges-dev-2026-10-14.md, sources/cfp/2026-10-17--dejan-menges--teaching-twenty-languages.md, sources/conversations/2026-10-17--org--dejan-photo-and-role.md, sources/conversations/2026-10-14--org--speakers-before-sessions.md.
+  Sources: sources/conversations/2026-12-01--org--dejan-spotlight-two-phrases.md, sources/conversations/2026-11-24--org--improve-the-speaker-posts.md, sources/web/speakers/five-speakers-for-their-spotlights-2026-11-24.md, sources/web/speakers/menges-dev-2026-10-14.md, sources/cfp/2026-10-17--dejan-menges--teaching-twenty-languages.md, sources/conversations/2026-10-17--org--dejan-photo-and-role.md, sources/conversations/2026-10-14--org--speakers-before-sessions.md.
 
 ### Sat 5 Dec 2026, week 8: Thank you, IPI Academy
 
