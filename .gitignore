@@ -1,0 +1,31 @@
+.env
+.env.*
+*.swp
+*~
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+node_modules/
+.venv/
+.idea/
+.vscode/
+.pytest_cache/
+
+# Claude Code: machine-local settings and working copies
+.claude/settings.local.json
+.claude/worktrees/
+# impeccable, the design skill: the engine binary is platform-specific and
+# fetched, checksum-verified, by .claude/skills/impeccable/scripts/impeccable on first run.
+.claude/skills/impeccable/scripts/bin/
+# impeccable working files: screenshots, reviews and build state stay local
+.impeccable/review/
+.impeccable/build/
+.impeccable/critique/
+.impeccable/surfaces/
+.impeccable/config.local.json
+
+# The goat's painted masters stay on the organiser's machine: generated images are kept out of this
+# public repository, except the web images built from them. Only their manifest is tracked.
+/art/goat/*
+!/art/goat/manifest.json

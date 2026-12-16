@@ -1,0 +1,1120 @@
+# Places in Tuzla where hosts could run an event, shown on the Make it yours page
+# (site/extend.html, built by tools/extensions.py). Researched 2026-10-23; each
+# place lists the pages its facts come from under sources. GoatConf has arranged
+# nothing with any of them: each is a place a host could ask.
+#
+# Only places with approved: true appear on the site; the organiser approves
+# each one. The first 33 approved on 2026-10-23,
+# the next 16 and 9 more the same day. Distances are computed from lat/lon to IPI Academy (places.yml);
+# where only a street was found, the point is the street's (point: street).
+# people is the largest group a source says the place holds (seats, or a
+# crowd it has had), for the size filter; size says it in words. metres stands
+# in for lat/lon where a source gives only a distance. suits lists the kinds of event (tools/extensions.py KINDS) the
+# place fits. check_first marks places GoatConf may use for its own program.
+# photo is a file under site/img/venues/, with its record beside the original
+# in assets/images/venues/.
+checked: '2026-10-23'
+venues:
+
+- id: narodno-pozoriste
+  name: Narodno pozorište Tuzla
+  english: The National Theatre
+  kind: culture
+  address: Pozorišna 4
+  lat: 44.53651
+  lon: 18.677225
+  people: 290
+  size: One hall of 290 seats, 220 in the stalls and 70 on the balcony.
+  setting: indoor
+  suits: [evening-event, podcast]
+  about: Tuzla's theatre rents its hall for outside events through a booking request form, with stage, lighting and sound plans on its site.
+  contact: [https://nptz.ba, nptz@nptz.ba, produkcija@nptz.ba, +387 35 251 645]
+  check_first: true
+  sources:
+  - https://nptz.ba/pozoriste/
+  - https://nptz.ba/wp-content/uploads/2019/04/Zahtjev-za-kori%C5%A1tenje-sale-NP-TZ.pdf
+  - https://nptz.ba/kontakt/
+  photo: narodno-pozoriste.jpg
+  approved: true
+
+- id: hkc-sveti-franjo
+  name: HKC "Sveti Franjo"
+  english: The church in glass, a cultural centre
+  kind: culture
+  address: Stari grad bb, behind the Chamber of Commerce
+  people: 240
+  size: A multifunctional hall with a stage and loose chairs; a 2017 concert drew about 240 people. No seat count is published.
+  setting: both
+  suits: [evening-event, podcast, meetup]
+  about: A cultural centre on the site of the old Catholic church, its hall built in the church's outline with glass walls, plus a small lecture hall, a café and a lawn. It hosts concerts, plays, fairs and a book fair.
+  contact: [https://fst.ba/hkc-sveti-franjo-1, samostantuzla@fst.ba, +387 35 266 314]
+  check_first: true
+  sources:
+  - https://fst.ba/hkc-sveti-franjo-1
+  - https://fst.ba/
+  - https://www.klix.ba/vijesti/bih/tuzla-ce-uskoro-dobiti-katolicki-kulturni-centar-objekt-vrijedan-tri-miliona-km/181208073
+  - https://go-bosnia.com/entitet/hrvatski-kulturni-centar-sveti-franjo/
+  photo: hkc-sveti-franjo.jpg
+  approved: true
+
+- id: dom-mladih
+  name: Dom mladih Tuzla
+  english: The youth centre
+  kind: culture
+  address: Dragiše Trifkovića 2
+  lat: 44.535938
+  lon: 18.686841
+  size: A chamber stage and halls; no seat counts are published.
+  setting: indoor
+  suits: [evening-event, karaoke, meetup, workshop]
+  about: Any association or informal group of young people may use its rooms, for concerts of popular and classical music, festivals, conferences and cultural and entertainment events.
+  contact: [rukovodilacdommladih@centarzakulturutuzla.ba, +387 35 362 620]
+  sources:
+  - https://centarzakulturutuzla.ba/centar/dom-mladih/o-domu-mladih/
+  - https://tuzlainfo.ba/index.php/najava-dogadaja-2/item/314100-u-domu-mladih-besplatna-predstava-za-djecu/
+  - https://centarzakulturutuzla.ba/kontakt/
+  photo: dom-mladih.jpg
+  approved: true
+
+- id: kuca-plamena-mira
+  name: Kuća plamena mira
+  english: The Peace Flame House
+  kind: culture
+  address: Šetalište Slana banja bb, in Slana banja park
+  lat: 44.53781
+  lon: 18.68892
+  point: park
+  size: No room list or capacity is published.
+  setting: indoor
+  suits: [evening-event, workshop, meetup]
+  about: A house in the park above the lakes, run by a citizens' association, that organises concerts, plays, celebrations and workshops. The house has no right angles and good acoustics.
+  contact: [http://www.kpm.ba, kucaplamenamira@gmail.com, +387 35 276 330]
+  sources:
+  - http://www.kpm.ba/
+  - http://www.kpm.ba/koncert-umjetnicke-muzike-2/
+  photo: kuca-plamena-mira.jpg
+  approved: true
+
+- id: atelje-ismet-mujezinovic
+  name: Atelje "Ismet Mujezinović"
+  english: The Atelier and its garden
+  kind: culture
+  address: Klosterska 19
+  lat: 44.537146
+  lon: 18.681045
+  size: A workshop space and a garden in the centre; capacity is not published.
+  setting: both
+  suits: [evening-event, meetup, workshop]
+  about: The painter's house and garden, which host concerts, exhibitions, book launches, conferences and workshops, with garden concerts every summer.
+  contact: [direktor@centarzakulturutuzla.ba, +387 35 252 002]
+  sources:
+  - https://centarzakulturutuzla.ba/centar/medunarodna-galerija-portreta/atelje-ismet-mujezinovic/
+  - https://tuzlainfo.ba/index.php/novosti/item/273457-koncert-musica-bosnae-pod-zvijezdama-tuzlanska-publika-uzivala-u-spoju-klasicne-muzike-i-sevdaha/
+  - https://centarzakulturutuzla.ba/kontakt/
+  photo: atelje-ismet-mujezinovic.jpg
+  approved: true
+
+- id: dom-knjizevnosti
+  name: Dom književnosti
+  english: The House of Literature
+  kind: culture
+  address: Old town
+  lat: 44.53825
+  lon: 18.67647
+  size: Spaces and seats are not published.
+  setting: indoor
+  suits: [meetup, podcast]
+  about: A house for literature run by the city's culture centre, a short walk from IPI Academy.
+  contact: [protokol@centarzakulturutuzla.ba, +387 35 362 622]
+  sources:
+  - https://centarzakulturutuzla.ba/centar/dom-mladih/dom-knjizevnosti-tuzla/
+  - https://centarzakulturutuzla.ba/kontakt/
+  - assets/osm/tuzla-venues-2026-10-23.json
+  photo: dom-knjizevnosti.jpg
+  approved: true
+
+- id: galerija-portreta
+  name: Međunarodna galerija portreta
+  english: The International Portrait Gallery
+  kind: culture
+  address: 2. tuzlanske brigade 13
+  lat: 44.53594
+  lon: 18.6871
+  size: Exhibition halls; seats are not published.
+  setting: indoor
+  suits: [meetup, evening-event]
+  about: A gallery that also hosts concerts and round tables. Two of its collections are a national monument, so expect limits on food, drink and noise.
+  contact: [rukovodilacgalerijaportreta@centarzakulturutuzla.ba, +387 35 276 150]
+  sources:
+  - https://centarzakulturutuzla.ba/centar/medunarodna-galerija-portreta/o-galeriji/
+  - https://centarzakulturutuzla.ba/2023/08/23/odrzan-koncert-damira-durmanovica-klavir-u-medunarodnoj-galeriji-portreta-tuzla/
+  - https://centarzakulturutuzla.ba/kontakt/
+  photo: galerija-portreta.jpg
+  approved: true
+
+- id: bkc
+  name: BKC Tuzla
+  english: The Bosnian Cultural Centre
+  kind: culture
+  address: Mije Keroševića Guje 3
+  lat: 44.5336
+  lon: 18.65493
+  people: 603
+  size: A 603-seat hall, the 127-seat Blue Hall with sound and a projector, a 30-seat room, two galleries and a 150-seat chamber stage.
+  setting: indoor
+  suits: [evening-event, workshop, meetup, podcast, hackathon]
+  about: The canton's big cultural centre, with published 2026 prices from 150 KM for the small room for three hours. Non-profit programmes under a signed cooperation agreement pay no fee.
+  contact: [https://bkctuzla.ba, info@bkctuzla.ba, +387 35 282 296]
+  sources:
+  - https://bkctuzla.ba/o-bkc-u-tuzla/
+  - https://bkctuzla.ba/wp-content/uploads/2026/01/CJENOVNIK-USLUGA-U-JU-BKC-TK-TUZLA.pdf
+  - https://bkctuzla.ba/kontakt/
+  photo: bkc.jpg
+  approved: true
+
+- id: pivnica-taverna
+  name: Pivnica Taverna
+  english: The brewery's beer hall
+  kind: bar
+  address: Maršala Tita 163
+  lat: 44.534993
+  lon: 18.68907
+  people: 132
+  size: 132 seats in the cellar and 50 more in the summer garden.
+  setting: both
+  suits: [evening-event, karaoke, meetup]
+  about: The cellar of the 1884 brewery, with live music on Fridays and Saturdays, open for private parties and events.
+  contact: [rkv.pivnice@pivaratuzla.ba, +387 35 300 110]
+  sources:
+  - https://www.pivaratuzla.ba/PivnicaTaverna/
+  photo: pivnica-taverna.jpg
+  approved: true
+
+- id: nardi-pub
+  name: Nardi Pub
+  kind: bar
+  address: Hadžibakirbega Tuzlića 3
+  lat: 44.537382
+  lon: 18.67721
+  point: street
+  size: A pub on two floors; capacity is not published.
+  setting: indoor
+  suits: [evening-event, karaoke]
+  about: Live gigs from Thursday to Saturday, and open for private parties, celebrations and promotions.
+  contact: [https://www.nardipub.com, nardipub@gmail.com, +387 61 787 673]
+  sources:
+  - https://www.nardipub.com/
+  - https://www.inyourpocket.com/bosnia-herzegovina/tuzla/venues/nardi-pub
+  photo: nardi-pub.jpg
+  approved: true
+
+- id: park-pub
+  name: Park Pub
+  kind: bar
+  address: Đorđa Mihajlovića 4, by the City Park
+  lat: 44.5373
+  lon: 18.67864
+  size: Capacity is not published.
+  setting: indoor
+  suits: [evening-event, meetup, other]
+  about: A pub in the City Park with frequent live music, where the 2026 Staropramen pub quiz league holds its Tuzla rounds.
+  contact: [+387 61 366 192]
+  sources:
+  - https://www.inyourpocket.com/bosnia-herzegovina/tuzla/venues/park-pub
+  - https://tztz.ba/en/restaurants/park-pub/
+  - https://pubkviz.ba/gdje-se-odrzava-liga/
+  photo: park-pub.jpg
+  approved: true
+
+- id: wine-whiskey-bar
+  name: Wine & Whiskey Bar
+  kind: bar
+  address: Đorđa Mihajlovića 4, by the City Park
+  lat: 44.537158
+  lon: 18.678292
+  point: street
+  size: A bar with a terrace; capacity is not published.
+  setting: both
+  suits: [evening-event, meetup]
+  about: Live music at weekends, next door to Park Pub.
+  contact: [+387 61 366 192]
+  sources:
+  - https://www.inyourpocket.com/bosnia-herzegovina/tuzla/venues/wine-whiskey-bar
+  photo: wine-whiskey-bar.jpg
+  approved: true
+
+- id: just-caffe-pub
+  name: Just Caffe Pub
+  kind: bar
+  address: Jevrejska bb
+  lat: 44.53791
+  lon: 18.67691
+  size: Capacity is not published.
+  setting: indoor
+  suits: [meetup, evening-event]
+  about: A busy city-centre café and pub with a central bar and regular live music nights.
+  contact: [https://www.facebook.com/justcaffepub/, +387 62 233 761]
+  sources:
+  - https://www.inyourpocket.com/bosnia-herzegovina/tuzla/venues/just-caffe-pub
+  photo: just-caffe-pub.jpg
+  approved: true
+
+- id: cafe-sloboda
+  name: Cafe Sloboda
+  kind: bar
+  address: Solni trg 10
+  lat: 44.537917
+  lon: 18.67617
+  size: A café-bar with a terrace; capacity is not published.
+  setting: both
+  suits: [meetup, evening-event, karaoke]
+  about: A café-bar on the Salt Square with DJ sets and bands.
+  contact: [http://www.caffesloboda.ba, https://www.instagram.com/cafesloboda/, +387 60 33 03 330]
+  sources:
+  - https://www.inyourpocket.com/bosnia-herzegovina/tuzla/venues/cafe-sloboda
+  - https://tztz.ba/en/kafici-i-klubovi/sloboda-caffe-bar/
+  photo: cafe-sloboda.jpg
+  approved: true
+
+- id: jazz-cafe
+  name: Jazz Cafe
+  kind: bar
+  address: VI bosanske brigade 39
+  metres: 300
+  point: street
+  size: Capacity is not published.
+  setting: indoor
+  suits: [evening-event, meetup]
+  about: A bar with frequent live music and concerts.
+  contact: [https://www.inyourpocket.com/bosnia-herzegovina/tuzla/venues/jazz-cafe]
+  sources:
+  - https://www.inyourpocket.com/bosnia-herzegovina/tuzla/venues/jazz-cafe
+  photo: jazz-cafe.jpg
+  approved: true
+
+- id: wint-lounge-bar
+  name: WINT Lounge Bar
+  kind: bar
+  address: ZAVNOBiH-a 13, in the Hotel Tuzla building
+  lat: 44.531495
+  lon: 18.687797
+  size: A cocktail lounge; capacity is not published.
+  setting: indoor
+  suits: [evening-event]
+  about: A cocktail lounge run by Barista, which also organises events.
+  contact: [https://barista.ba, info@barista.ba, +387 62 001 110]
+  sources:
+  - https://tztz.ba/en/kafici-i-klubovi/wint-lounge-bar/
+  - https://barista.ba/
+  photo: wint-lounge-bar.jpg
+  approved: true
+
+- id: the-loft-terrace-bar
+  name: The Loft Terrace Bar
+  kind: bar
+  address: Hotel Tehnograd, ninth floor, Lazerević bb, Slavinovići
+  metres: 4000
+  people: 100
+  size: A terrace for 100 and an indoor space for 70.
+  setting: both
+  suits: [evening-event, meetup, workshop]
+  about: A rooftop venue built for private parties, promotions, seminars and trainings, a taxi ride from the centre.
+  contact: [https://barista.ba, info@barista.ba, +387 62 001 110]
+  sources:
+  - https://tztz.ba/en/restaurants/the-loft-terrace-bar/
+  - http://hotel-tehnograd.com/
+  - https://tztz.ba/en/hotels/hotel-tehnograd/
+  photo: the-loft-terrace-bar.jpg
+  approved: true
+
+- id: caffe-bar-central
+  name: Caffe Bar Central
+  kind: cafe
+  address: Freedom Square, in the Barok building
+  lat: 44.538958
+  lon: 18.674859
+  size: A café with a terrace on the square; capacity is not published.
+  setting: both
+  suits: [meetup, karaoke]
+  about: A café on Freedom Square, a minute from IPI Academy. Tell it ahead about a group.
+  contact: [https://www.inyourpocket.com/bosnia-herzegovina/tuzla/venues/caffe-bar-central]
+  sources:
+  - https://www.inyourpocket.com/bosnia-herzegovina/tuzla/venues/caffe-bar-central
+  - assets/osm/tuzla-venue-lookups-2026-10-23.json
+  photo: caffe-bar-central.jpg
+  approved: true
+
+- id: barok
+  name: Barok
+  kind: cafe
+  address: Trg slobode 4
+  lat: 44.538973
+  lon: 18.674806
+  size: A pizzeria, café and bar; capacity is not published.
+  setting: both
+  suits: [meetup, karaoke]
+  about: A pizzeria and café-bar on Freedom Square.
+  contact: [https://www.pizzeriabarok.com/, +387 62 775 441]
+  sources:
+  - https://www.inyourpocket.com/bosnia-herzegovina/tuzla/venues/barok
+  - assets/osm/tuzla-venue-lookups-2026-10-23.json
+  photo: barok.jpg
+  approved: true
+
+- id: coffee-zone
+  name: Coffee Zone
+  kind: cafe
+  address: Fra Grge Martića 30
+  lat: 44.539149
+  lon: 18.671761
+  point: street
+  size: A café with a summer garden; capacity is not published.
+  setting: both
+  suits: [meetup]
+  about: A café with a garden, a few minutes from IPI Academy.
+  contact: [+387 60 33 76 248]
+  sources:
+  - https://www.inyourpocket.com/bosnia-herzegovina/tuzla/venues/coffee-zone
+  photo: coffee-zone.jpg
+  approved: true
+
+- id: restoran-zlatnik
+  name: Restoran Zlatnik
+  kind: restaurant
+  address: Šetalište Slana banja, by the lakes
+  lat: 44.538425
+  lon: 18.684882
+  people: 200
+  size: Up to 200 guests, with a large summer garden.
+  setting: both
+  suits: [evening-event, meetup]
+  about: A restaurant by the Pannonian Lake that hosts seminars and events.
+  contact: [https://www.restoranzlatnik.com, +387 35 261 225]
+  sources:
+  - https://tztz.ba/en/restaurants/restoran-zlatnik/
+  - https://www.inyourpocket.com/bosnia-herzegovina/tuzla/venues/zlatnik
+  photo: restoran-zlatnik.jpg
+  approved: true
+
+- id: heartland
+  name: Heartland
+  kind: restaurant
+  address: Kazan mahala 10
+  lat: 44.535997
+  lon: 18.678755
+  point: street
+  people: 120
+  size: 120 seats.
+  setting: indoor
+  suits: [evening-event]
+  about: A hotel restaurant in the centre for a group dinner.
+  contact: [https://heartland.ba, info@heartland.ba, +387 35 255 111]
+  sources:
+  - https://tztz.ba/en/restaurants/restoran-heartland/
+  photo: heartland.jpg
+  approved: true
+
+- id: hotel-miris-dunja-88
+  name: Hotel Miris Dunja 88
+  kind: hotel
+  address: Goli brijeg 8
+  lat: 44.53635
+  lon: 18.67564
+  people: 100
+  size: A meeting and seminar hall for up to 100.
+  setting: indoor
+  suits: [workshop, meetup, hackathon]
+  about: A hotel in the pedestrian zone whose hall suits seminars, receptions and small celebrations.
+  contact: [info@mirisdunja88.ba, +387 35 296 453]
+  sources:
+  - https://tztz.ba/en/hotels/hotel-miris-dunja-88/
+  photo: hotel-miris-dunja-88.jpg
+  approved: true
+
+- id: hotel-tuzla
+  name: Hotel Tuzla
+  kind: hotel
+  address: ZAVNOBiH-a 13
+  lat: 44.531495
+  lon: 18.687797
+  people: 300
+  size: The Crystal Hall for 300, a 120-seat congress hall and a 35-seat room.
+  setting: indoor
+  suits: [workshop, meetup, hackathon, evening-event]
+  about: The big hotel on the edge of the centre. The goat statue is said to stand in front of it.
+  contact: [https://tztz.ba/en/hotels/hotel-tuzla/]
+  sources:
+  - https://tztz.ba/en/hotels/hotel-tuzla/
+  photo: hotel-tuzla.jpg
+  approved: true
+
+- id: hotel-salis
+  name: Hotel Salis
+  kind: hotel
+  address: Soli 4
+  lat: 44.53301
+  lon: 18.64481
+  people: 200
+  size: A 200-seat conference hall of 255 m², with a projector, sound and microphones.
+  setting: indoor
+  suits: [workshop, hackathon, meetup]
+  about: A hotel west of the centre with a fitted conference hall.
+  contact: [https://hotelsalis.ba, reception@hotelsalis.ba, +387 35 560 000]
+  sources:
+  - https://hotelsalis.ba/ba/konferencije-i-dogaaji
+  photo: hotel-salis.jpg
+  approved: true
+
+- id: hotel-mellain
+  name: Hotel Mellain
+  kind: hotel
+  address: Aleja Alije Izetbegovića 3
+  lat: 44.53398
+  lon: 18.68726
+  size: Several halls and a nightclub with its own sound and lights; seat counts are not published.
+  setting: indoor
+  suits: [workshop, evening-event]
+  about: A hotel with business rooms for meetings and corporate events, and a nightclub.
+  contact: [http://mellainhotel.com, info@mellainhotel.com, +387 35 365 500]
+  sources:
+  - https://tztz.ba/en/hotels/hotel-mellain/
+  - http://mellainhotel.com/
+  photo: hotel-mellain.jpg
+  approved: true
+
+- id: motel-royal
+  name: Motel Royal
+  kind: hotel
+  address: Bosne srebrene 105/A
+  lat: 44.534742
+  lon: 18.659221
+  people: 100
+  size: A room for 30 and a restaurant for 100.
+  setting: indoor
+  suits: [workshop, meetup]
+  about: A motel west of the centre with a meeting room.
+  contact: [https://www.royalmotel.ba/, info@royalmotel.ba, +387 35 315 666]
+  sources:
+  - https://tztz.ba/en/hotels/motel-royal/
+  photo: motel-royal.jpg
+  approved: true
+
+- id: code-hub-tuzla
+  name: Code Hub Tuzla, BIT Centar
+  english: The coworking space of the IT centre
+  kind: study
+  address: BIT Centar, Trg slobode 16
+  lat: 44.539193
+  lon: 18.67594
+  people: 42
+  size: 130 m² with a 42-seat events room, a 12-seat meeting room, a 12-place training room, 9 desks and a cafeteria.
+  setting: indoor
+  suits: [meetup, workshop, hackathon]
+  about: A coworking space in BIT Centar, the hub of the city's IT companies, with conference rooms and an event space for rent.
+  contact: [https://www.bitcentar.com, info@bit.ba, +387 35 304 650]
+  sources:
+  - https://tehnopolis.me/en/five-days-of-inspiration-learning-and-networking-in-tuzla/
+  - https://vestbee.com/blog/articles/best-coworking-spaces-for-startups-in-bosnia-and-herzegovina-montenegro-and-kosovo
+  - https://www.bitcentar.com/usluge/rezervacija-sala
+  - https://www.bitcentar.com/english
+  - https://www.bitcentar.com/kontakti
+  photo: code-hub-tuzla.jpg
+  approved: true
+
+- id: biblioteka-dervis-susic
+  name: Biblioteka "Derviš Sušić"
+  english: The public and university library
+  kind: study
+  address: Mihajla i Živka Crnogorčevića 7
+  lat: 44.53744
+  lon: 18.67935
+  size: Capacity is not published.
+  setting: indoor
+  suits: [meetup, workshop]
+  about: The city's library, which co-hosted lectures, a student workshop and a film screening in 2026.
+  contact: [https://nubt.ba]
+  sources:
+  - https://nubt.ba/public-and-university-library-qdervi-suiq-tuzla/
+  - https://mzv.gov.cz/sarajevo/bs/Kultura_i_obrazovanje/X2026_05_26_den_ceske_kultury_v_tuzle.html
+  photo: biblioteka-dervis-susic.jpg
+  approved: true
+
+- id: tehnoloski-fakultet
+  name: Tehnološki fakultet
+  english: The University of Tuzla's Faculty of Technology
+  kind: study
+  address: University of Tuzla
+  people: 16
+  size: A computer lab that held a 16-student hackathon.
+  setting: indoor
+  suits: [hackathon, workshop]
+  about: The faculty ran a three-day hackathon in its computer lab in March 2026.
+  contact: [https://tf.untz.ba, +387 35 320 741]
+  sources:
+  - https://tf.untz.ba/realiziran-prvi-hakaton-na-tehnoloskom-fakultetu-univerziteta-u-tuzli-u-sklopu-erasmus-trust-projekta/
+  photo: tehnoloski-fakultet.jpg
+  approved: true
+
+- id: freedom-square
+  name: Trg slobode
+  english: Freedom Square
+  kind: outdoors
+  address: Trg slobode
+  lat: 44.5393
+  lon: 18.6746
+  size: The city's main square.
+  setting: outdoor
+  suits: [trip, hike, other]
+  about: The square outside IPI Academy, where the hours off are spent and the tourist train leaves for the lakes. A meeting point for walks and trips; an event on the square itself needs the city's rules.
+  contact: []
+  sources:
+  - https://tztz.ba/en/square-of-freedom/
+  - https://tztz.ba/en/wp-content/uploads/2025/03/TUZLA-CITY-GUIDE.pdf
+  photo: freedom-square.jpg
+  approved: true
+
+- id: pannonian-lakes
+  name: Panonska jezera and Slana banja
+  english: The salt lakes and the park
+  kind: outdoors
+  address: Šetalište Slana banja
+  lat: 44.53949
+  lon: 18.68081
+  size: Three lakes, a beach and a park.
+  setting: outdoor
+  suits: [meetup, other, hike]
+  about: The salt lakes in the middle of town, open from 1 June, and the park beside them with paths and views. No event-hire terms were found.
+  contact: []
+  sources:
+  - https://tztz.ba/en/panonska-jezera/
+  - https://tztz.ba/en/walking-paths-salty-spa/
+  photo: pannonian-lakes.jpg
+  approved: true
+
+- id: ilincica
+  name: Ilinčica
+  kind: outdoors
+  address: Ilinčica, south of the centre
+  lat: 44.524915
+  lon: 18.674544
+  point: street
+  size: A hill park with an adventure park, a zip-line and a climbing wall.
+  setting: outdoor
+  suits: [hike, trip, other]
+  about: The hill people from Tuzla walk to every day. The adventure park is used only with trained staff.
+  contact: []
+  sources:
+  - https://n1info.ba/english/news/tuzla-opens-new-adventure-park-enhancing-tourism-and-outdoor-activities/
+  photo: ilincica.jpg
+  approved: true
+
+# Added on 2026-10-23 and approved by the organiser the same day.
+- id: caffe-bar-bluesberry
+  name: Caffe Bar Bluesberry
+  kind: bar
+  address: Turalibegova 13, in the City Park
+  lat: 44.537492
+  lon: 18.677749
+  size: A bar in the City Park; capacity is not published. The article's photos show a garden terrace.
+  setting: both
+  suits: [karaoke, evening-event, meetup, other]
+  about: A bar in the City Park, on the site of the former Urban BeaTZ, known for a busy programme of gigs and parties, quizzes, karaoke evenings, thrift markets and board-game get-togethers. A festival karaoke party ran there on 31 May 2024; no current schedule is published, so ask the bar for a night.
+  contact: [https://www.instagram.com/bluesberry.bar/]
+  sources:
+  - https://bonjour.ba/lifestyle/putovanja/tuzla-barovi
+  - https://www.tourismbih.com/location/caffe-bar-bluesberry/
+  - https://www.tripadvisor.com/Attraction_Review-g303197-d27849469-Reviews-Caffe_Bar_Bluesberry-Tuzla_Tuzla_Canton_Federation_of_Bosnia_and_Herzegovina.html
+  - https://www.viberate.com/city/tuzla/
+  - https://balans.co.ba/humanitarni-buvljak-za-pse-azila-nirina-sutra-u-tuzli/
+  - https://www.inyourpocket.com/bosnia-herzegovina/tuzla/venues/urban-beatz
+  - https://www.kvirhana.ba/copy-of-kvirhana-2024
+  photo: caffe-bar-bluesberry.jpg
+  approved: true
+
+- id: muzej-istocne-bosne
+  name: Muzej istočne Bosne
+  english: The Museum of Eastern Bosnia
+  kind: culture
+  address: Džindić mahala 21
+  lat: 44.542136
+  lon: 18.674065
+  size: A ground-floor exhibition space for thematic exhibitions; no room size or seat count is published.
+  setting: indoor
+  suits: [meetup, other]
+  about: The canton's main museum, with about 30,000 objects in archaeology, ethnology, history, art and natural history. It shows thematic exhibitions in its own building and is open to visitors on weekdays from 10:00 to 15:00; no room hire is advertised.
+  contact: [https://muzejib.com, +387 35 318 321]
+  sources:
+  - https://muzejib.com/o-muzeju/
+  - https://muzejib.com/novosti/
+  - https://www.tourismbih.com/location/museum-of-east-bosnia/
+  - https://tztz.ba/en/museum-of-eastern-bosnia-in-tuzla/
+  - https://tztz.ba/ba/muzej-istocne-bosne-tuzla/
+  - https://tztz.ba/ba/tuzla-muzej-istocne-bosne-s-oko-30-hiljada-eksponata-cuvar-bh-kulturne-bastine/
+  - https://commons.wikimedia.org/wiki/File:Museum_of_East_Bosnia,_Tuzla.jpg
+  photo: muzej-istocne-bosne.jpg
+  approved: true
+
+- id: ipi-student-hub
+  name: Student HUB @ipia
+  english: IPI Academy's student hub
+  kind: study
+  address: Kulina bana 2, inside IPI Academy
+  lat: 44.5404
+  lon: 18.6738
+  size: A designed space for students; capacity is not published.
+  setting: indoor
+  suits: [workshop, hackathon, meetup]
+  about: A space in IPI Academy where students develop their ideas and business plans for free, with modern equipment and mentoring. The academy also has an active student club.
+  contact: [https://ipi-akademija.ba, studenthub@ipi-akademija.ba, info@ipi-akademija.ba, +387 35 258 454]
+  check_first: true
+  sources:
+  - https://ipi-akademija.ba/o-nama
+  - https://ipi-akademija.ba/kontakt
+  - https://ipi-akademija.ba/studij-ipia
+  - https://ipi-akademija.ba/view-more/svecano-otvoren-studentski-hub-na-ipi-akademiji/146
+  - https://tuzlainfo.ba/index.php/novosti/item/17010-ipi-akademija-prva-visokoskolska-ustanova-u-tk-koja-otvara-studentski-hub/
+  photo: ipi-student-hub.jpg
+  approved: true
+
+- id: mamamia-origins
+  name: MamaMia Origins
+  kind: restaurant
+  address: Trg slobode bb
+  lat: 44.53971
+  lon: 18.675082
+  size: A restaurant with a candlelit cellar; capacity is not published.
+  setting: indoor
+  suits: [evening-event, other]
+  about: A steak and wine restaurant on Freedom Square, to the left of the fountain, in an Austro-Hungarian building with a candlelit cellar. No group or event terms are published.
+  contact: [+387 61 188 333]
+  sources:
+  - https://www.inyourpocket.com/bosnia-herzegovina/tuzla/venues/mama-mia-origins
+  - https://tztz.ba/en/restaurants/mama-mia-origins-steak-wiine-restaurant/
+  photo: mamamia-origins.jpg
+  approved: true
+
+- id: carsijska-cesma
+  name: Restoran Čaršijska česma
+  kind: restaurant
+  address: Trg žrtava genocida u Srebrenici 2, old town
+  lat: 44.538744
+  lon: 18.675538
+  point: street
+  size: Capacity is not published.
+  setting: indoor
+  suits: [other]
+  about: A traditional Bosnian restaurant styled as an old Bosnian house, often the first stop for tourists, with Bosnian food, coffee, boza and sevdalinka music. It serves no alcohol.
+  contact: [+387 35 258 408]
+  sources:
+  - https://www.inyourpocket.com/bosnia-herzegovina/tuzla/venues/carsijska-cesma
+  - https://tztz.ba/en/restaurants/restoran-carsijska-cesma/
+  photo: carsijska-cesma.jpg
+  approved: true
+
+- id: skpc-mejdan
+  name: SKPC Mejdan
+  english: The sports, cultural and business centre
+  kind: culture
+  address: Bosne Srebrene bb, Mejdan, west of the centre
+  lat: 44.536967
+  lon: 18.665048
+  size: A large university hall, a small sports hall, a bowling alley and exhibition and business rooms, 16,500 m² under cover; no seat counts are published.
+  setting: indoor
+  suits: [evening-event, other, meetup]
+  about: The city-owned hall for sport, concerts and fairs, with a bowling alley, exhibition rooms and business rooms to let. It hosted a team quiz for the Coffee and Chocolate Fair in May 2026.
+  contact: [http://mejdan.ba, mejdan@mejdan.ba, +387 35 228 825, +387 35 228 826]
+  sources:
+  - https://tztz.ba/en/skpc-mejdan/
+  - https://volimtuzlu.ba/index.php/download-now/najnovije/23499-quiz-by-dean-kotiga
+  - https://www.viberate.com/city/tuzla/
+  - http://mejdan.ba/kontakt/
+  - http://mejdan.ba/o-nama/
+  - http://mejdan.ba/zakup-prostora/
+  - http://mejdan.ba/
+  - https://www.companywall.ba/firma/jp-skpc-mejdan-doo-tuzla/MMxiZSKC
+  - http://mejdan.ba/arhiva-slika/
+  photo: skpc-mejdan.jpg
+  approved: true
+
+- id: cinestar-tuzla
+  name: CineStar and Brunswick bowling, Bingo City Center
+  english: The cinema and bowling alley in the mall
+  kind: culture
+  address: Bingo City Center, Mitra Trifunovića Uče 2
+  lat: 44.532494
+  lon: 18.65226
+  people: 45
+  size: Five cinema halls, with private screenings for up to 45 people at weekends and 20 on some weekdays; a bowling alley with 12 lanes.
+  setting: indoor
+  suits: [evening-event, other]
+  about: CineStar rents a whole hall for a private screening from 180 KM, booked online at least four days ahead, and runs company screenings priced by hall size. The same mall has a 12-lane bowling alley with pool tables and table football.
+  contact: [https://cinestarcinemas.ba/tuzla-bingo-city-center, info.bih@cinestarcinemas.eu, +387 36 333 340, https://tuzla.bingocitycenter.ba, +387 35 288 699]
+  sources:
+  - https://cinestarcinemas.ba/tvoje-privatno-kino-1046
+  - https://cinestarcinemas.ba/business-movies-1075
+  - https://cinestarcinemas.ba/kontakti-i-radno-vrijeme-1126
+  - https://tztz.ba/en/bingo-city-centar/
+  - https://www.inyourpocket.com/bosnia-herzegovina/tuzla/venues/bingo-entertainment-centre
+  - https://tuzla.bingocitycenter.ba/
+  photo: cinestar-tuzla.jpg
+  approved: true
+
+- id: restoran-kvin
+  name: Restoran KVIN
+  kind: restaurant
+  address: Bingo City Center, Mitra Trifunovića Uče 2
+  lat: 44.532232
+  lon: 18.651961
+  size: A café, a bar, a restaurant area and a VIP hall; capacity is not published.
+  setting: indoor
+  suits: [evening-event, meetup, other]
+  about: A restaurant in Bingo City Center with four parts, including a VIP hall, made for friendly gatherings and corporate events, with a vegan menu. It is run by Barista, the company behind the WINT cocktail bar.
+  contact: [https://barista.ba, info@barista.ba, +387 61 659 759]
+  sources:
+  - https://tztz.ba/en/restaurants/restaurant-kvin/
+  - https://barista.ba/
+  - https://tuzla.bingocitycenter.ba/
+  photo: restoran-kvin.jpg
+  approved: true
+
+- id: muzej-soli
+  name: Muzej soli
+  english: The Salt Museum
+  kind: culture
+  address: Solana d.d., Soli 3, Kreka
+  lat: 44.533095
+  lon: 18.647433
+  point: street
+  size: Capacity is not published.
+  setting: indoor
+  suits: [trip, other]
+  about: The museum of the old Kreka saltworks, a national monument, inside the working salt factory a few kilometres from the centre. Visits are by appointment only, and the exhibits have no English text.
+  contact: [https://solana.ba, +387 35 282 342, +387 35 287 211]
+  sources:
+  - https://www.inyourpocket.com/bosnia-herzegovina/tuzla/venues/museum-of-salt
+  - https://solana.ba/muzej/
+  - https://solana.ba/kontakt/
+  - https://tztz.ba/en/salt-museum/
+  photo: muzej-soli.jpg
+  approved: true
+
+- id: svedska-kuca-solidarnosti
+  name: Švedska kuća solidarnosti
+  english: The Swedish House of Solidarity, Lipnica
+  kind: culture
+  address: Lipnica
+  lat: 44.564916
+  lon: 18.604598
+  point: street
+  size: A large hall, a multipurpose computer room and a workshop room; no seat counts are published.
+  setting: indoor
+  suits: [evening-event, workshop, hackathon, meetup]
+  about: A community house of the city's Centar za kulturu that offers its rooms for cultural events, celebrations, concerts, band rehearsals, lectures and courses.
+  contact: [https://centarzakulturutuzla.ba, rukovodilacdommladih@centarzakulturutuzla.ba, +387 35 362 620]
+  sources:
+  - https://centarzakulturutuzla.ba/centar/dom-mladih/svedska-kuca-solidarnosti/
+  - https://centarzakulturutuzla.ba/kontakt/
+  - https://centarzakulturutuzla.ba/2020/05/13/odrzano-predavanje-na-temu-uloga-roditelja-u-sportskim-aktivnostima-djece-u-kuci-solidarnosti-gornja-lipnica/
+  - https://tuzlainfo.ba/index.php/novosti/item/190826-lipnica-gradjani-razgovarali-o-zagadjenju-i-mogucnostima-energetski-efikasnijeg-grijanja/
+  photo: svedska-kuca-solidarnosti.jpg
+  approved: true
+
+- id: drustveni-dom-gornja-tuzla
+  name: Društveni dom Gornja Tuzla
+  english: The community house in Gornja Tuzla
+  kind: culture
+  address: Gornja Tuzla
+  lat: 44.557477
+  lon: 18.762281
+  point: street
+  people: 150
+  size: A two-storey house of 1,500 m² with a terrace, a hall with 150 seats for cultural events and a hall with 50 seats for parties, plus a library.
+  setting: indoor
+  suits: [evening-event, meetup, trip]
+  about: The Centar za kulturu's community house in Gornja Tuzla, with a 150-seat hall for cultural events and celebrations and a 50-seat hall for parties and get-togethers, which it also lets to local associations.
+  contact: [https://centarzakulturutuzla.ba, rukovodilacdommladih@centarzakulturutuzla.ba, +387 35 362 620]
+  sources:
+  - https://centarzakulturutuzla.ba/centar/dom-mladih/drustveni-dom-gornja-tuzla/
+  - https://centarzakulturutuzla.ba/kontakt/
+  - https://www.fondacijatz.org/page/22/4473
+  - https://centarzakulturutuzla.ba/2020/05/06/odrzan-koncert-kud-a-pejo-markovic-i-hkud-a-husino-u-drustvenom-domu-gornja-tuzla/
+  - https://centarzakulturutuzla.ba/2021/10/28/odrzan-nastup-folklornog-ansambla-panonija-iz-tuzle-u-drustvenom-domu-gornja-tuzla/
+  photo: drustveni-dom-gornja-tuzla.jpg
+  approved: true
+
+- id: paintball-area
+  name: Paintball klub AREA Tuzla
+  english: The paintball club
+  kind: outdoors
+  address: Vukovarska bb, Šići
+  lat: 44.518977
+  lon: 18.577623
+  point: street
+  size: An outdoor paintball field; capacity is not published.
+  setting: outdoor
+  suits: [other, trip]
+  about: A sports association that organises recreational paintball games for individuals and organised groups from Bosnia and abroad.
+  contact: [+387 61 854 886, paintball.klub.area.tuzla@gmail.com]
+  sources:
+  - https://tztz.ba/en/sportsko-udruzenje-paintball-area-tuzla/
+  photo: paintball-area.jpg
+  approved: true
+
+- id: hotel-senad-od-bosne
+  name: Hotel Senad od Bosne
+  english: The lake hotel at Modrac
+  kind: hotel
+  address: Jezero Modrac, Prokosovići
+  lat: 44.505589
+  lon: 18.50535
+  size: A hotel with an open lake-view terrace; event directories give one meeting room for 100 people, not verified.
+  setting: both
+  suits: [trip, meetup, other]
+  about: A hotel on the shore of Lake Modrac with an open terrace over the water, which offers itself for team building, family trips and business meetings.
+  contact: [https://hotelsenadodbosne.com, +387 35 561 222, +387 35 561 333]
+  sources:
+  - https://hotelsenadodbosne.com/
+  - https://en.wikipedia.org/wiki/Modrac_Lake
+  photo: hotel-senad-od-bosne.jpg
+  approved: true
+
+- id: konjuh
+  name: Zaštićeni pejzaž Konjuh
+  english: The Konjuh protected landscape
+  kind: outdoors
+  address: Konjuh mountain, managed from Grab potok bb, Banovići
+  lat: 44.276016
+  lon: 18.580675
+  point: park
+  size: A mountain area with picnic shelters, outdoor tables, bungalows and mountain houses for hire; Bebrava cave takes groups of 5 to 30.
+  setting: outdoor
+  suits: [hike, trip]
+  about: A protected mountain landscape whose managers rent large and small picnic shelters, outdoor tables, bungalows and mountain houses by the day and lead guided walks for 15 KM an hour (2021 price list).
+  contact: [https://www.zpkonjuh.ba, kontakt@zpkonjuh.ba, +387 35 880 636]
+  sources:
+  - https://www.zpkonjuh.ba/
+  - https://www.zpkonjuh.ba/informacije.html
+  - https://www.zpkonjuh.ba/cjenovnik.html
+  - https://en.wikipedia.org/wiki/Konjuh_(mountain)
+  photo: konjuh.jpg
+  approved: true
+
+- id: stari-grad-srebrenik
+  name: Stari grad Srebrenik
+  english: Srebrenik fortress
+  kind: outdoors
+  address: Gornji Srebrenik, above Srebrenik
+  lat: 44.702348
+  lon: 18.539825
+  point: street
+  size: A medieval fortress on a rock; a day trip.
+  setting: outdoor
+  suits: [trip, hike]
+  about: A 14th-century fortress on a steep rock above the Tinja valley, first mentioned in 1333. The town's tourist board suggests a day trip of the fortress, the panorama, the town park and a local lunch.
+  contact: [https://tzsrebrenik.ba, turizam@srebrenik.ba, +387 35 369 162]
+  sources:
+  - https://tzsrebrenik.ba/
+  - https://en.wikipedia.org/wiki/Srebrenik_Fortress
+  photo: stari-grad-srebrenik.jpg
+  approved: true
+
+- id: kula-gradacac
+  name: Bijela kula, Gradačac
+  english: The White Tower of Gradačac
+  kind: outdoors
+  address: Stari grad, Gradačac
+  lat: 44.877117
+  lon: 18.425688
+  size: A castle complex with a restaurant at the top of the tower; capacity is not published.
+  setting: both
+  suits: [trip]
+  about: The tower of Husein-kapetan Gradaščević in Gradačac's old-town castle, a national monument, restored in 2003 with a restaurant at the top serving Bosnian food over a view of the town.
+  contact: [https://visitgradacac.ba, info@visitgradacac.ba, +387 35 817 222]
+  sources:
+  - https://visitgradacac.ba/kula-zmaja-od-bosne/
+  - https://visitgradacac.ba/kontakt/
+  - https://en.wikipedia.org/wiki/Grada%C4%8Dac
+  photo: kula-gradacac.jpg
+  approved: true
+
+# Added on 2026-10-23, the third round, and approved the same day.
+- id: caffe-baza
+  name: Caffe Baza
+  kind: bar
+  address: Hadžibakirbega Tuzlića 8a
+  lat: 44.537384
+  lon: 18.677207
+  point: street
+  size: Capacity is not published.
+  setting: indoor
+  suits: [evening-event, meetup, other]
+  about: A rock and metal café-bar with craft beer that hosts frequent gigs, mostly rock, as well as regular pub quizzes, stand-up comedy and exhibitions. The Tuzla Live association books concerts there, most recently on 19 March 2026.
+  contact: [https://www.instagram.com/baza.tuzla/, https://www.facebook.com/baza.tuzla/]
+  sources:
+  - https://gdjeizaci.ba/rezultat/baza-caffe-bar/
+  - https://tuzlalive.org/?cat=33
+  approved: true
+
+- id: friendly-fire-tuzla
+  name: Friendly Fire Tuzla
+  english: A gaming café at the Kapija
+  kind: cafe
+  address: Turalibegova 1 (Kapija)
+  lat: 44.538339
+  lon: 18.677092
+  size: A gaming café with 25 PCs, according to a third-party listing; capacity is not published.
+  setting: indoor
+  suits: [evening-event, other]
+  about: A gaming café of the Friendly Fire chain where staff find visitors people to play with. It is open from noon to midnight, and to 02:00 on Fridays and Saturdays, and takes reservations and birthday parties by message.
+  contact: [https://friendlyfireesports.com/locations/tuzla, +387 61 689 424]
+  sources:
+  - https://friendlyfireesports.com/locations/tuzla
+  - https://langame.ru/bosnia/799462039_computerniy_club_friendly-fire-tuzla_tuzla
+  photo: friendly-fire-tuzla.jpg
+  approved: true
+
+- id: lounge-bar-hugos
+  name: Lounge Bar Hugo's
+  kind: bar
+  address: Đorđa Mihajlovića bb
+  lat: 44.537306
+  lon: 18.679142
+  size: Capacity is not published.
+  setting: indoor
+  suits: [evening-event]
+  about: A lounge bar in the centre, opened in December 2021, with live folk, pop and rock music. A live set was listed for 23 October 2026.
+  contact: [https://www.instagram.com/lounge_bar_hugos/, +387 62 121 213]
+  sources:
+  - https://tuzlanski.ba/carsija/u-tuzli-svecano-otvoren-lounge-bar-hugos-mjesto-za-sve-generacije/
+  - https://www.vikend.ba/tuzla/
+  - https://lovebih.com/en/gdje-izaci-u-tuzli/
+  photo: lounge-bar-hugos.jpg
+  approved: true
+
+- id: sagittarius
+  name: Restoran & caffe Sagittarius
+  kind: restaurant
+  address: Maršala Tita 2
+  lat: 44.534872
+  lon: 18.682101
+  point: street
+  size: No room size or capacity is published.
+  setting: indoor
+  suits: [meetup, evening-event]
+  about: A restaurant and café with a long aquarium that offers itself for graduation and birthday parties, business meetings and gatherings of friends, booked by phone. It is open Monday to Saturday, 07:00 to 23:00.
+  contact: [https://sagittarius.ba, info@sagittarius.ba, +387 35 299 069]
+  sources:
+  - https://sagittarius.ba/
+  - https://www.inyourpocket.com/bosnia-herzegovina/tuzla/venues/sagittarius
+  photo: sagittarius.jpg
+  approved: true
+
+- id: night-club-madeira
+  name: Night Club Madeira
+  english: The wine bar and club in the basement of Hotel Tuzla
+  kind: bar
+  address: ZAVNOBiH-a 13, basement of Hotel Tuzla
+  lat: 44.53146
+  lon: 18.688225
+  people: 50
+  size: The Tourist Board gives Vinoteka Madeira 50 seats; the club's own capacity is not published.
+  setting: indoor
+  suits: [evening-event]
+  about: A wine bar and night club in the basement of Hotel Tuzla, open Friday to Sunday from 18:00 to 03:00, with DJ nights in October 2026 and the University of Tuzla freshers' party on 13 November 2026.
+  contact: [https://www.instagram.com/madeiranightclub/, +387 62 944 445]
+  sources:
+  - https://gdjeizaci.ba/rezultat/night-club-madeira/
+  - https://www.vikend.ba/tuzla/
+  - https://tztz.ba/en/restaurants/vinoteka-madeira/
+  - https://lovebih.com/en/gdje-izaci-u-tuzli/
+  photo: night-club-madeira.jpg
+  approved: true
+
+- id: rock-the-lock
+  name: Rock The Lock, Escape Room Tuzla
+  english: The escape room
+  kind: culture
+  address: Mehmedalije Maka Dizdara 68, Stupine
+  lat: 44.529215
+  lon: 18.692713
+  people: 6
+  size: Three themed rooms for teams of 2 to 5, with a sixth player free, 60 minutes a game.
+  setting: indoor
+  suits: [other]
+  about: Tuzla Canton's first escape room, opened with three rooms (Pacijent 68, The Office, Bomb Squad). Search extracts give prices from 40 KM for two to 70 KM for five; its website did not load on 23 October 2026, so a host checks it is still open.
+  contact: [https://www.facebook.com/rockthelocktuzla/, +387 61 050 668]
+  sources:
+  - https://tuzlanski.ba/carsija/escape-room-koncept-svjetski-hit-je-stigao-u-tuzlu/
+  - https://www.escaperoomtuzla.com/ba/rock-the-lock-escape-room-tuzla/
+  photo: rock-the-lock.jpg
+  approved: true
+
+- id: bbcc-lukavac
+  name: BBCC Beat Bar Cafe Club, Lukavac
+  english: A music club in Lukavac
+  kind: bar
+  address: Titova bb, in JU Centar za kulturu, Lukavac
+  lat: 44.531687
+  lon: 18.53367
+  people: 400
+  size: About 400 people (2012 listing), with a summer garden.
+  setting: both
+  suits: [evening-event, workshop]
+  about: A music club in Lukavac's culture centre, open since 2011, with stage sound and lighting and equipment for audio and video presentations. It has a tribute concert booked for 6 November 2026.
+  contact: [https://www.facebook.com/BBCC.Lukavac, https://www.instagram.com/bbcc.lukavac/, +387 61 606 334]
+  sources:
+  - https://gdjeizaci.ba/rezultat/bbcc/
+  - http://bosnian-metal.blogspot.com/2012/02/bbcc-beat-bar-cafe-club-lukavac.html
+  - https://sodalive.ba/aktuelnosti/kultura/u-lukavcu-otvoren-bbcc-klub/
+  - https://lukavacki.ba/muzicko-poetska-noc-u-bbcc-lukavac-okupila-brojne-ljubitelje-umjetnosti/
+  - https://allevents.in/tuzla/concerts
+  photo: bbcc-lukavac.jpg
+  approved: true
+
+- id: planinarski-dom-javorje
+  name: Planinarski dom Javorje, PD Konjuh Tuzla
+  english: The Tuzla hiking club and its lodge on Konjuh
+  kind: outdoors
+  address: Javorje, near Goletići, Konjuh (Kladanj); club office Patriotske lige 4, Tuzla
+  lat: 44.288229
+  lon: 18.643616
+  people: 150
+  size: Four rooms of four beds and a shared area with 22 beds; about 150 people came on one hike in October 2026.
+  setting: both
+  suits: [hike, trip]
+  about: The mountain lodge of PD Konjuh, Tuzla's hiking club of 75 years and the largest in the country, at 1,002 m on Konjuh. On 17 October 2026 it hosted a University of Tuzla hike of about 150 people, and it guides visiting clubs on walks of 2 to 4 hours from the lodge.
+  contact: [pdkonjuh1951@gmail.com, https://www.facebook.com/pdkonjuh.ba/]
+  sources:
+  - https://psbih.ba/clanice-saveza/planinarsko-drustvo-konjuh-tuzla/
+  - https://psbih.ba/planinarski-domovi/planinarski-dom-javorje-konjuh/
+  - https://untz.ba/en/blog/50-years-of-the-university-of-tuzla-150-participants-join-a-hiking-excursion-to-konjuh-mountain/
+  - https://www.hpdzeljeznicar.hr/izleti/konjuh-bih-pl-dom-javorje-tuzla-i-pl-dom-vrsane-18-20-09-2026
+  - https://www.rtvslon.ba/pd-konjuh-tuzla-75-godina/
+  - https://www.rtvslon.ba/pd-konjuh-tuzla-implementira-projekat-jacanje-pjesackog-koridora-u-prekogranicnoj-oblasti-srbije-i-bih/
+  - https://psbih.ba/wp-content/uploads/2024/07/Adresar-PSFBiH-03-07-2024.pdf
+  - https://dojam.ba/2025/08/19/planinarsko-drustvo-konjuh-tuzla-poziv-za-nove-clanove/
+  photo: planinarski-dom-javorje.jpg
+  approved: true
+
+- id: hotel-muska-voda
+  name: Hotel Muška voda
+  english: A forest hotel and sports complex near Kladanj
+  kind: hotel
+  address: Pauč bb, Kladanj
+  lat: 44.238487
+  lon: 18.591774
+  people: 400
+  size: A 400-seat restaurant and a 100-seat conference hall (2022); 75 rooms and apartments and 3 bungalows.
+  setting: both
+  suits: [trip, hike, meetup, workshop]
+  about: A hotel at about 700 m in the forest of the Konjuh protected landscape, with pools, sports courts, a pitch, bike hire and cycle paths, which a 2026 canton tourism guide calls suited to organised groups.
+  contact: [https://muska-voda.ba, recepcija@muska-voda.ba, +387 35 560 996]
+  sources:
+  - https://muska-voda.ba/
+  - https://muska-voda.ba/o-hotelu/
+  - https://muska-voda.ba/aktivnosti/
+  - https://muska-voda.ba/kontakt/
+  - https://faktor.ba/bosna-i-hercegovina/aktuelno/vlasnik-kasim-selimovic-otkriva-kada-se-otvara-kompleks-muska-voda-kod-kladnja-i-sta-ce-nuditi-gostima/132356
+  - https://www.rtvslon.ba/kladanj-muska-voda-konjuh-pecine/
+  photo: hotel-muska-voda.jpg
+  approved: true

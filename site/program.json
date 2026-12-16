@@ -1,0 +1,103 @@
+{
+  "name": "GoatConf 2027",
+  "url": "https://goatconf.com/",
+  "summary": "A free conference for people who build and sell software: engineers, designers, product people, founders, and the incurably curious dreamers and visionaries. Any programming language, any stack. An excuse to hang out with like-minded people and learn from folks sharing their current best. In Tuzla, Bosnia and Herzegovina, on 3–5 June 2027.",
+  "timezone": "Europe/Sarajevo",
+  "venue": {
+    "name": "IPI Academy (IPI Akademija Tuzla)",
+    "address": "Kulina bana 2, 75000 Tuzla, Bosnia and Herzegovina",
+    "lat": 44.5404,
+    "lon": 18.6738
+  },
+  "register": "https://luma.com/event/evt-dU4KbLhpIAm9Y9V",
+  "propose_a_session": "https://goatconf.com/talk",
+  "days": [
+    {
+      "date": "2027-06-03",
+      "name": "Thursday 3rd June",
+      "welcome": "09:45",
+      "end": "17:00",
+      "slots": [
+        "10:00",
+        "12:00",
+        "14:00",
+        "16:00"
+      ],
+      "after_each_slot": {
+        "10:00": "Hour off, in the cafés on Freedom Square",
+        "12:00": "Lunch in town, one hour",
+        "14:00": "Hour off, in the cafés on Freedom Square"
+      },
+      "note": "Four one-hour slots in every room, an hour off after each. Welcome at 09:45."
+    },
+    {
+      "date": "2027-06-04",
+      "name": "Friday 4th June",
+      "welcome": "09:15",
+      "end": "16:30",
+      "slots": [
+        "09:30",
+        "11:30",
+        "13:30",
+        "15:30"
+      ],
+      "after_each_slot": {
+        "09:30": "Hour off, in the cafés on Freedom Square",
+        "11:30": "Lunch in town, one hour",
+        "13:30": "Hour off, in the cafés on Freedom Square"
+      },
+      "note": "Four slots, starting half an hour earlier than Thursday. Welcome at 09:15."
+    },
+    {
+      "date": "2027-06-05",
+      "name": "Saturday 5th June",
+      "note": "No talks. The community's day: the organiser's lake day, plus events people add."
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Main hall",
+      "seats": "ground floor, 150 seats"
+    },
+    {
+      "name": "First-floor hall",
+      "seats": "100 seats"
+    },
+    {
+      "name": "Second-floor room",
+      "seats": "34 seats"
+    },
+    {
+      "name": "Computer centre 1",
+      "seats": "20 seats"
+    },
+    {
+      "name": "Computer centre 2",
+      "seats": "26 seats"
+    },
+    {
+      "name": "Top-floor room",
+      "seats": "24 seats"
+    },
+    {
+      "name": "The old student club",
+      "seats": "13 seats"
+    }
+  ],
+  "sessions": [],
+  "events": [
+    {
+      "name": "BH Professionals Meetup",
+      "page": "https://goatconf.com/event-bh-professionals-meetup",
+      "kind": "meetup",
+      "host": "Bosnia & Herzegovina Futures Foundation",
+      "where": "Venue to be announced, Tuzla",
+      "start": "2027-06-05T18:00:00+02:00",
+      "end": "2027-06-05T21:00:00+02:00",
+      "cost": "free, registration required",
+      "registration": "https://forms.gle/fGYsykm3EBt1ugbo9",
+      "about": "Bosnia and Herzegovina Futures Foundation has a pleasure of inviting you to our Professionals Meetup in Tuzla, part of GoatConf 2027.",
+      "note": "Part of GoatConf 2027, accepted by the organiser and run by its host."
+    }
+  ]
+}

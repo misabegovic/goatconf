@@ -1,0 +1,69 @@
+# GoatConf 2027
+
+> A free conference for people who build and sell software: engineers, designers, product people, founders, and the incurably curious dreamers and visionaries. Any programming language, any stack. An excuse to hang out with like-minded people and learn from folks sharing their current best. In Tuzla, Bosnia and Herzegovina, on 3–5 June 2027. One-hour sessions in every room of IPI Academy, long breaks in town, and a day for the community.
+
+- Dates: Thursday 3rd and Friday 4th June 2027 are talk days; Saturday 5th June 2027 is the community day.
+- Place: IPI Academy, Kulina bana 2, 75000 Tuzla, Bosnia and Herzegovina, next to Freedom Square (Trg slobode).
+- Price: tickets are free. Registration asks only for a name and an email, on Luma.
+- Format: one-hour talks, panels and workshops in all seven rooms of IPI Academy, with an hour off after each slot: the hallway track, in the cafés on Freedom Square, to meet the speakers and each other. Proposals for 30 minutes are welcome too, and may be paired into one hour. A session that needs more than an hour can say how long in its proposal, and the organiser sees if it can be made to work. Closer to June, people with a ticket also register for the sessions they want, because each room has only so many seats; everyone with a ticket gets an email with how, and seats nobody registered for go to whoever is at the door.
+- Friday starts half an hour earlier, at 09:30, and ends at 16:30.
+- Saturday has no talks: it is the community's day, with the organiser's day at the Pannonian salt lakes, plus events people add, such as walks and meetups.
+- Talks: an open call; anyone may propose a session, first-time speakers welcome. We read every proposal.
+- Supporters: companies can support GoatConf online for 500 EUR plus VAT where it applies (logo and link on the site, one social post, a mention in attendee emails; nothing at the venue), arranged with the organiser at info@muhamed.at, or pay a supplier directly. A host who funds and organises an accepted event is listed as a supporter too, if they agree. Speakers pay their own travel and stay; money from supporters that the event does not need goes first to refunding speakers who pay their own way, after the event, never promised.
+- Recording: GoatConf aims to record the sessions in the two big halls of IPI Academy, the main hall and the first-floor hall; this is not promised yet, as it depends on the available budget. People may also bring a camera or a podcast, and a supporter may pay for a crew.
+
+Register: https://luma.com/event/evt-dU4KbLhpIAm9Y9V
+Propose a session: https://goatconf.com/talk
+Contact: info@muhamed.at, or the form at https://goatconf.com/contact
+Follow GoatConf: LinkedIn https://www.linkedin.com/company/goatconf/, X https://x.com/goatconf
+
+## Speakers
+
+- [Paul Campbell](https://goatconf.com/speaker-paul-campbell): Co-founder and CEO of Tito
+- [Roy Tomeij](https://goatconf.com/speaker-roy-tomeij): Co-founder of AppSignal
+- [Carmine Paolino](https://goatconf.com/speaker-carmine-paolino): Creator of RubyLLM, founder of Plenty
+- [Dejan Menges](https://goatconf.com/speaker-dejan-menges): Staff Engineer at Vinted, author of Enola
+- [Amar Mahmutbegović](https://goatconf.com/speaker-amar-mahmutbegovic): Co-founder and Head of Engineering at Semblie
+- [Cristian Planas](https://goatconf.com/speaker-cristian-planas): Principal Engineer at Combinaut, author of Rails Scales!
+- [Christoph Lipautz](https://goatconf.com/speaker-christoph-lipautz): Senior Staff Engineer at Meister
+- [Predrag Radenkovic](https://goatconf.com/speaker-predrag-radenkovic): CTO at *codeplain
+
+## Supporters
+
+- [IPI Academy](https://goatconf.com/supporter-ipi-academy): Host and partner: the rooms at IPI Academy
+- [*codeplain](https://goatconf.com/supporter-codeplain): Predrag Radenkovic's travel
+- [Bosnia & Herzegovina Futures Foundation](https://goatconf.com/supporter-bh-futures-foundation): Funding and organising the BH Professionals Meetup on Saturday 5 June
+- [Meister](https://goatconf.com/supporter-meister): Christoph Lipautz's travel
+- [wroclove.rb](https://goatconf.com/supporter-wroclove-rb): Community partner: social media
+
+## Events people add
+
+- [BH Professionals Meetup](https://goatconf.com/event-bh-professionals-meetup): Meetup, 5 June 2027, 18:00 to 21:00, run by Bosnia & Herzegovina Futures Foundation
+
+## Pages
+
+- [GoatConf 2027: a free conference in Tuzla](https://goatconf.com/): A free conference for people who build and sell software, in Tuzla, Bosnia and Herzegovina, 3–5 June 2027. Any language, any stack.
+- [Program: GoatConf 2027, 3–5 June, Tuzla](https://goatconf.com/program): The GoatConf 2027 program: two core days, Thursday 3rd and Friday 4th June, in every room of IPI Academy, Tuzla, and Saturday 5th June for the community.
+- [Register: GoatConf 2027](https://goatconf.com/register): Register for free for GoatConf 2027 in Tuzla: core days Thursday 3rd and Friday 4th June at IPI Academy, community day Saturday 5th June.
+- [Propose a session: GoatConf 2027](https://goatconf.com/talk): Propose a talk, a panel, a workshop or something else that fits an hour for GoatConf 2027 in Tuzla: one-hour slots on 3rd and 4th June, every proposal read by the organiser, no strict deadline.
+- [Getting here, staying and money: GoatConf 2027](https://goatconf.com/travel): How to reach Tuzla, where to stay, what things cost and what to plan for: flights, buses, hotels, money, phones and visas, with the date each price was checked.
+- [Speakers: GoatConf 2027, 3–5 June, Tuzla](https://goatconf.com/speakers): The speakers at GoatConf 2027 in Tuzla: their sessions, in their own words.
+- [Make it yours: GoatConf 2027](https://goatconf.com/extend): Every GoatConf is shaped by who joins it. Add a meetup, a party, a walk or a workshop to GoatConf 2027 in Tuzla: how to host, what to run, and places to ask.
+- [Supporters: GoatConf 2027, 3–5 June, Tuzla](https://goatconf.com/supporters): The companies and communities that make GoatConf 2027 possible, and how to support it online: one level, 500 euro, nothing at the venue.
+- [The charter: GoatConf 2027](https://goatconf.com/charter): What GoatConf is and what it will not do: free, small on purpose, supporters online only, and four rules for everything people add.
+- [Code of conduct: GoatConf 2027](https://goatconf.com/code-of-conduct): The code of conduct for GoatConf 2027 in Tuzla, and how to make a confidential report.
+- [Accessibility: GoatConf 2027](https://goatconf.com/access): What to expect at GoatConf 2027 if you use a wheelchair, are deaf or hard of hearing, or are blind or have low vision: what we know, what we are still checking, and how to tell us what you need.
+- [Contact: GoatConf 2027](https://goatconf.com/contact): Contact the GoatConf 2027 organiser: questions, supporting the conference, press, data requests and confidential code of conduct reports.
+- [Brand: GoatConf 2027](https://goatconf.com/brand): The GoatConf seal, the goat, the wordmark, colours and type, with files to download for posts, slides, badges and T-shirts.
+- [Goatchi: keep a GoatConf goat](https://goatconf.com/goatchi): Goatchi: keep a GoatConf goat in your browser. Feed it, play with it and let it sleep; it counts the days to GoatConf in Tuzla.
+- [Stickers: GoatConf 2027, 3–5 June, Tuzla](https://goatconf.com/stickers): GoatConf 2027 stickers to download: the goat in its roles and out in Tuzla, the seal and a few words, as images or a sheet to print.
+
+## Data
+
+- [The program as JSON](https://goatconf.com/program.json): every day, room, session and event, with times in Central European Summer Time.
+- [The days for a calendar](https://goatconf.com/goatconf-2027.ics): Thursday, Friday and Saturday as calendar events.
+
+## Optional
+
+- [Sitemap](https://goatconf.com/sitemap.xml)
+- [The source and the records behind this site](https://github.com/misabegovic/goatconf)

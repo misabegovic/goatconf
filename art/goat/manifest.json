@@ -1,0 +1,2515 @@
+{
+ "asleep": {
+  "edge": null,
+  "eyes": null,
+  "group": "base",
+  "h": 449,
+  "w": 640
+ },
+ "coder-eating": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 611,
+  "w": 499
+ },
+ "coder-happy": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 567,
+  "w": 485
+ },
+ "coder-hiking": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 640,
+  "w": 489
+ },
+ "coder-hungry": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 629,
+  "w": 450
+ },
+ "coder-packing": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 640,
+  "w": 514
+ },
+ "coder-playing": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 596,
+  "w": 543
+ },
+ "coder-sleeping": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 442,
+  "w": 614
+ },
+ "coder-sulking": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 596,
+  "w": 440
+ },
+ "cook-eating": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 640,
+  "w": 478
+ },
+ "cook-happy": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 588,
+  "w": 530
+ },
+ "cook-hiking": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 633,
+  "w": 492
+ },
+ "cook-hungry": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 640,
+  "w": 477
+ },
+ "cook-packing": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 640,
+  "w": 424
+ },
+ "cook-playing": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 609,
+  "w": 569
+ },
+ "cook-sleeping": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 400,
+  "w": 614
+ },
+ "cook-sulking": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 597,
+  "w": 519
+ },
+ "goat-hungry": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 599,
+  "w": 436
+ },
+ "goat-packing": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 623,
+  "w": 477
+ },
+ "goat-playing": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 600,
+  "w": 580
+ },
+ "goat-sulking": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 602,
+  "w": 438
+ },
+ "hidden-eating": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 548,
+  "w": 510
+ },
+ "hidden-happy": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 640,
+  "w": 404
+ },
+ "hidden-hiking": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 606,
+  "w": 520
+ },
+ "hidden-hungry": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 608,
+  "w": 564
+ },
+ "hidden-packing": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 605,
+  "w": 477
+ },
+ "hidden-playing": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 640,
+  "w": 495
+ },
+ "hidden-sleeping": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 502,
+  "w": 551
+ },
+ "hidden-sulking": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 429,
+  "w": 522
+ },
+ "host-eating": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 595,
+  "w": 478
+ },
+ "host-happy": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 559,
+  "w": 454
+ },
+ "host-hiking": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 602,
+  "w": 429
+ },
+ "host-hungry": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 629,
+  "w": 446
+ },
+ "host-packing": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 618,
+  "w": 471
+ },
+ "host-playing": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 621,
+  "w": 490
+ },
+ "host-sleeping": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 420,
+  "w": 621
+ },
+ "host-sulking": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 572,
+  "w": 432
+ },
+ "jumping": {
+  "edge": null,
+  "eyes": [
+   144,
+   172,
+   332,
+   288
+  ],
+  "group": "base",
+  "h": 640,
+  "w": 393
+ },
+ "peek-coder": {
+  "edge": 596,
+  "eyes": [
+   203,
+   187,
+   451,
+   330
+  ],
+  "group": "roles",
+  "h": 640,
+  "turn": {
+   "band": 506,
+   "pad": 96
+  },
+  "w": 627
+ },
+ "peek-coder-ears": {
+  "anim_of": "peek-coder",
+  "edge": 531,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "w": 627
+ },
+ "peek-coder-petted": {
+  "anim_of": "peek-coder",
+  "edge": 531,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "w": 627
+ },
+ "peek-coder-scratch": {
+  "anim_of": "peek-coder",
+  "edge": 531,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "w": 627
+ },
+ "peek-coder-sneeze": {
+  "anim_of": "peek-coder",
+  "edge": 531,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "w": 627
+ },
+ "peek-coder-wink": {
+  "anim_of": "peek-coder",
+  "edge": 531,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "w": 627
+ },
+ "peek-coder-yawn": {
+  "anim_of": "peek-coder",
+  "edge": 531,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "w": 627
+ },
+ "peek-cook": {
+  "edge": 551,
+  "eyes": [
+   162,
+   196,
+   385,
+   338
+  ],
+  "group": "roles",
+  "h": 640,
+  "turn": {
+   "band": 495,
+   "pad": 96
+  },
+  "w": 475
+ },
+ "peek-cook-ears": {
+  "anim_of": "peek-cook",
+  "edge": 270,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "w": 475
+ },
+ "peek-cook-petted": {
+  "anim_of": "peek-cook",
+  "edge": 270,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "w": 475
+ },
+ "peek-cook-scratch": {
+  "anim_of": "peek-cook",
+  "edge": 270,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "w": 475
+ },
+ "peek-cook-sneeze": {
+  "anim_of": "peek-cook",
+  "edge": 270,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "w": 475
+ },
+ "peek-cook-wink": {
+  "anim_of": "peek-cook",
+  "edge": 270,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "w": 475
+ },
+ "peek-cook-yawn": {
+  "anim_of": "peek-cook",
+  "edge": 270,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "w": 475
+ },
+ "peek-hidden": {
+  "edge": 320,
+  "eyes": [
+   209,
+   196,
+   446,
+   241
+  ],
+  "group": "roles",
+  "h": 366,
+  "turn": {
+   "band": 429,
+   "pad": 93
+  },
+  "w": 621
+ },
+ "peek-hidden-ears": {
+  "anim_of": "peek-hidden",
+  "edge": 320,
+  "eyes": null,
+  "group": "anim",
+  "h": 366,
+  "w": 621
+ },
+ "peek-hidden-petted": {
+  "anim_of": "peek-hidden",
+  "edge": 320,
+  "eyes": null,
+  "group": "anim",
+  "h": 366,
+  "w": 621
+ },
+ "peek-hidden-scratch": {
+  "anim_of": "peek-hidden",
+  "edge": 320,
+  "eyes": null,
+  "group": "anim",
+  "h": 366,
+  "w": 621
+ },
+ "peek-hidden-sneeze": {
+  "anim_of": "peek-hidden",
+  "edge": 320,
+  "eyes": null,
+  "group": "anim",
+  "h": 366,
+  "w": 621
+ },
+ "peek-hidden-wink": {
+  "anim_of": "peek-hidden",
+  "edge": 320,
+  "eyes": null,
+  "group": "anim",
+  "h": 366,
+  "w": 621
+ },
+ "peek-hidden-yawn": {
+  "anim_of": "peek-hidden",
+  "edge": 320,
+  "eyes": null,
+  "group": "anim",
+  "h": 366,
+  "w": 621
+ },
+ "peek-host": {
+  "edge": 616,
+  "eyes": [
+   199,
+   195,
+   491,
+   361
+  ],
+  "group": "roles",
+  "h": 640,
+  "turn": {
+   "band": 476,
+   "pad": 0
+  },
+  "w": 617
+ },
+ "peek-host-ears": {
+  "anim_of": "peek-host",
+  "edge": 591,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "w": 617
+ },
+ "peek-host-petted": {
+  "anim_of": "peek-host",
+  "edge": 591,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "w": 617
+ },
+ "peek-host-scratch": {
+  "anim_of": "peek-host",
+  "edge": 591,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "w": 617
+ },
+ "peek-host-sneeze": {
+  "anim_of": "peek-host",
+  "edge": 591,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "w": 617
+ },
+ "peek-host-wink": {
+  "anim_of": "peek-host",
+  "edge": 591,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "w": 617
+ },
+ "peek-host-yawn": {
+  "anim_of": "peek-host",
+  "edge": 591,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "w": 617
+ },
+ "peek-pirate": {
+  "edge": 600,
+  "eyes": [
+   103,
+   230,
+   312,
+   400
+  ],
+  "group": "roles",
+  "h": 640,
+  "turn": {
+   "band": 522,
+   "pad": 96
+  },
+  "w": 605
+ },
+ "peek-pirate-ears": {
+  "anim_of": "peek-pirate",
+  "edge": 588,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "w": 605
+ },
+ "peek-pirate-petted": {
+  "anim_of": "peek-pirate",
+  "edge": 588,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "w": 605
+ },
+ "peek-pirate-scratch": {
+  "anim_of": "peek-pirate",
+  "edge": 588,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "w": 605
+ },
+ "peek-pirate-sneeze": {
+  "anim_of": "peek-pirate",
+  "edge": 588,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "w": 605
+ },
+ "peek-pirate-wink": {
+  "anim_of": "peek-pirate",
+  "edge": 588,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "w": 605
+ },
+ "peek-pirate-yawn": {
+  "anim_of": "peek-pirate",
+  "edge": 588,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "w": 605
+ },
+ "peek-speaker": {
+  "edge": 572,
+  "eyes": [
+   194,
+   177,
+   446,
+   328
+  ],
+  "group": "roles",
+  "h": 640,
+  "turn": {
+   "band": 506,
+   "pad": 96
+  },
+  "w": 568
+ },
+ "peek-speaker-ears": {
+  "anim_of": "peek-speaker",
+  "edge": 524,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "w": 568
+ },
+ "peek-speaker-petted": {
+  "anim_of": "peek-speaker",
+  "edge": 524,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "w": 568
+ },
+ "peek-speaker-scratch": {
+  "anim_of": "peek-speaker",
+  "edge": 524,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "w": 568
+ },
+ "peek-speaker-sneeze": {
+  "anim_of": "peek-speaker",
+  "edge": 524,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "w": 568
+ },
+ "peek-speaker-wink": {
+  "anim_of": "peek-speaker",
+  "edge": 524,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "w": 568
+ },
+ "peek-speaker-yawn": {
+  "anim_of": "peek-speaker",
+  "edge": 524,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "w": 568
+ },
+ "peeking": {
+  "edge": 470,
+  "eyes": [
+   196,
+   214,
+   508,
+   370
+  ],
+  "group": "base",
+  "h": 522,
+  "turn": {
+   "band": 569,
+   "pad": 96
+  },
+  "w": 640
+ },
+ "peeking-ears": {
+  "anim_of": "peeking",
+  "edge": 176,
+  "eyes": null,
+  "group": "anim",
+  "h": 522,
+  "w": 640
+ },
+ "peeking-petted": {
+  "anim_of": "peeking",
+  "edge": 176,
+  "eyes": null,
+  "group": "anim",
+  "h": 522,
+  "w": 640
+ },
+ "peeking-scratch": {
+  "anim_of": "peeking",
+  "edge": 176,
+  "eyes": null,
+  "group": "anim",
+  "h": 522,
+  "w": 640
+ },
+ "peeking-sneeze": {
+  "anim_of": "peeking",
+  "edge": 176,
+  "eyes": null,
+  "group": "anim",
+  "h": 522,
+  "w": 640
+ },
+ "peeking-wink": {
+  "anim_of": "peeking",
+  "edge": 176,
+  "eyes": null,
+  "group": "anim",
+  "h": 522,
+  "w": 640
+ },
+ "peeking-yawn": {
+  "anim_of": "peeking",
+  "edge": 176,
+  "eyes": null,
+  "group": "anim",
+  "h": 522,
+  "w": 640
+ },
+ "pirate-eating": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 590,
+  "w": 490
+ },
+ "pirate-happy": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 586,
+  "w": 531
+ },
+ "pirate-hiking": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 639,
+  "w": 483
+ },
+ "pirate-hungry": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 625,
+  "w": 504
+ },
+ "pirate-packing": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 640,
+  "w": 451
+ },
+ "pirate-playing": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 640,
+  "w": 554
+ },
+ "pirate-sleeping": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 528,
+  "w": 608
+ },
+ "pirate-sulking": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 557,
+  "w": 536
+ },
+ "sitting": {
+  "edge": null,
+  "eyes": [
+   136,
+   166,
+   370,
+   292
+  ],
+  "group": "base",
+  "h": 640,
+  "w": 464
+ },
+ "sitting-ears": {
+  "anim_of": "sitting",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.075,
+  "w": 464
+ },
+ "sitting-petted": {
+  "anim_of": "sitting",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.0765,
+  "w": 465
+ },
+ "sitting-scratch": {
+  "anim_of": "sitting",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.186,
+  "w": 464
+ },
+ "sitting-sneeze": {
+  "anim_of": "sitting",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.0816,
+  "w": 465
+ },
+ "sitting-stretch": {
+  "anim_of": "sitting",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.6787,
+  "w": 465
+ },
+ "sitting-tail": {
+  "anim_of": "sitting",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.0184,
+  "w": 465
+ },
+ "speaker-amar-mahmutbegovic": {
+  "edge": 575,
+  "eyes": [
+   235,
+   141,
+   537,
+   420
+  ],
+  "gaze": true,
+  "group": "speakers",
+  "h": 679,
+  "w": 721
+ },
+ "speaker-amar-mahmutbegovic-ears": {
+  "anim_of": "speaker-amar-mahmutbegovic",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 391,
+  "w": 415
+ },
+ "speaker-amar-mahmutbegovic-gaze-00": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 679,
+  "w": 721
+ },
+ "speaker-amar-mahmutbegovic-gaze-01": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 679,
+  "w": 721
+ },
+ "speaker-amar-mahmutbegovic-gaze-02": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 679,
+  "w": 721
+ },
+ "speaker-amar-mahmutbegovic-gaze-10": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 679,
+  "w": 721
+ },
+ "speaker-amar-mahmutbegovic-gaze-11": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 679,
+  "w": 721
+ },
+ "speaker-amar-mahmutbegovic-gaze-12": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 679,
+  "w": 721
+ },
+ "speaker-amar-mahmutbegovic-gaze-20": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 679,
+  "w": 721
+ },
+ "speaker-amar-mahmutbegovic-gaze-21": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 679,
+  "w": 721
+ },
+ "speaker-amar-mahmutbegovic-gaze-22": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 679,
+  "w": 721
+ },
+ "speaker-amar-mahmutbegovic-petted": {
+  "anim_of": "speaker-amar-mahmutbegovic",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 391,
+  "w": 415
+ },
+ "speaker-amar-mahmutbegovic-scratch": {
+  "anim_of": "speaker-amar-mahmutbegovic",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 391,
+  "w": 415
+ },
+ "speaker-amar-mahmutbegovic-sitting": {
+  "edge": null,
+  "eyes": null,
+  "group": "speakers-sitting",
+  "h": 640,
+  "w": 404
+ },
+ "speaker-amar-mahmutbegovic-sneeze": {
+  "anim_of": "speaker-amar-mahmutbegovic",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 391,
+  "w": 415
+ },
+ "speaker-amar-mahmutbegovic-wink": {
+  "anim_of": "speaker-amar-mahmutbegovic",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 391,
+  "w": 415
+ },
+ "speaker-amar-mahmutbegovic-yawn": {
+  "anim_of": "speaker-amar-mahmutbegovic",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 391,
+  "w": 415
+ },
+ "speaker-carmine-paolino": {
+  "edge": 575,
+  "eyes": null,
+  "gaze": true,
+  "group": "speakers",
+  "h": 700,
+  "w": 769
+ },
+ "speaker-carmine-paolino-ears": {
+  "anim_of": "speaker-carmine-paolino",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 375,
+  "w": 412
+ },
+ "speaker-carmine-paolino-gaze-00": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 700,
+  "w": 769
+ },
+ "speaker-carmine-paolino-gaze-01": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 700,
+  "w": 769
+ },
+ "speaker-carmine-paolino-gaze-02": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 700,
+  "w": 769
+ },
+ "speaker-carmine-paolino-gaze-10": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 700,
+  "w": 769
+ },
+ "speaker-carmine-paolino-gaze-11": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 700,
+  "w": 769
+ },
+ "speaker-carmine-paolino-gaze-12": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 700,
+  "w": 769
+ },
+ "speaker-carmine-paolino-gaze-20": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 700,
+  "w": 769
+ },
+ "speaker-carmine-paolino-gaze-21": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 700,
+  "w": 769
+ },
+ "speaker-carmine-paolino-gaze-22": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 700,
+  "w": 769
+ },
+ "speaker-carmine-paolino-petted": {
+  "anim_of": "speaker-carmine-paolino",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 375,
+  "w": 412
+ },
+ "speaker-carmine-paolino-scratch": {
+  "anim_of": "speaker-carmine-paolino",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 375,
+  "w": 412
+ },
+ "speaker-carmine-paolino-sitting": {
+  "edge": null,
+  "eyes": null,
+  "group": "speakers-sitting",
+  "h": 640,
+  "w": 470
+ },
+ "speaker-carmine-paolino-sneeze": {
+  "anim_of": "speaker-carmine-paolino",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 375,
+  "w": 412
+ },
+ "speaker-carmine-paolino-wink": {
+  "anim_of": "speaker-carmine-paolino",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 375,
+  "w": 412
+ },
+ "speaker-carmine-paolino-yawn": {
+  "anim_of": "speaker-carmine-paolino",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 375,
+  "w": 412
+ },
+ "speaker-christoph-lipautz": {
+  "edge": 575,
+  "eyes": [
+   224,
+   177,
+   499,
+   338
+  ],
+  "gaze": true,
+  "group": "speakers",
+  "h": 683,
+  "w": 711
+ },
+ "speaker-christoph-lipautz-ears": {
+  "anim_of": "speaker-christoph-lipautz",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 398,
+  "w": 414
+ },
+ "speaker-christoph-lipautz-gaze-00": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 683,
+  "w": 711
+ },
+ "speaker-christoph-lipautz-gaze-01": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 683,
+  "w": 711
+ },
+ "speaker-christoph-lipautz-gaze-02": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 683,
+  "w": 711
+ },
+ "speaker-christoph-lipautz-gaze-10": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 683,
+  "w": 711
+ },
+ "speaker-christoph-lipautz-gaze-11": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 683,
+  "w": 711
+ },
+ "speaker-christoph-lipautz-gaze-12": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 683,
+  "w": 711
+ },
+ "speaker-christoph-lipautz-gaze-20": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 683,
+  "w": 711
+ },
+ "speaker-christoph-lipautz-gaze-21": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 683,
+  "w": 711
+ },
+ "speaker-christoph-lipautz-gaze-22": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 683,
+  "w": 711
+ },
+ "speaker-christoph-lipautz-petted": {
+  "anim_of": "speaker-christoph-lipautz",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 398,
+  "w": 414
+ },
+ "speaker-christoph-lipautz-scratch": {
+  "anim_of": "speaker-christoph-lipautz",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 398,
+  "w": 414
+ },
+ "speaker-christoph-lipautz-sitting": {
+  "edge": null,
+  "eyes": null,
+  "group": "speakers-sitting",
+  "h": 640,
+  "w": 449
+ },
+ "speaker-christoph-lipautz-sneeze": {
+  "anim_of": "speaker-christoph-lipautz",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 398,
+  "w": 414
+ },
+ "speaker-christoph-lipautz-wink": {
+  "anim_of": "speaker-christoph-lipautz",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 398,
+  "w": 414
+ },
+ "speaker-christoph-lipautz-yawn": {
+  "anim_of": "speaker-christoph-lipautz",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 398,
+  "w": 414
+ },
+ "speaker-cristian-planas": {
+  "edge": 575,
+  "eyes": [
+   224,
+   147,
+   491,
+   348
+  ],
+  "gaze": true,
+  "group": "speakers",
+  "h": 681,
+  "w": 701
+ },
+ "speaker-cristian-planas-ears": {
+  "anim_of": "speaker-cristian-planas",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 399,
+  "w": 411
+ },
+ "speaker-cristian-planas-gaze-00": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 681,
+  "w": 701
+ },
+ "speaker-cristian-planas-gaze-01": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 681,
+  "w": 701
+ },
+ "speaker-cristian-planas-gaze-02": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 681,
+  "w": 701
+ },
+ "speaker-cristian-planas-gaze-10": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 681,
+  "w": 701
+ },
+ "speaker-cristian-planas-gaze-11": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 681,
+  "w": 701
+ },
+ "speaker-cristian-planas-gaze-12": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 681,
+  "w": 701
+ },
+ "speaker-cristian-planas-gaze-20": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 681,
+  "w": 701
+ },
+ "speaker-cristian-planas-gaze-21": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 681,
+  "w": 701
+ },
+ "speaker-cristian-planas-gaze-22": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 681,
+  "w": 701
+ },
+ "speaker-cristian-planas-petted": {
+  "anim_of": "speaker-cristian-planas",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 399,
+  "w": 411
+ },
+ "speaker-cristian-planas-scratch": {
+  "anim_of": "speaker-cristian-planas",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 399,
+  "w": 411
+ },
+ "speaker-cristian-planas-sitting": {
+  "edge": null,
+  "eyes": null,
+  "group": "speakers-sitting",
+  "h": 640,
+  "w": 446
+ },
+ "speaker-cristian-planas-sneeze": {
+  "anim_of": "speaker-cristian-planas",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 399,
+  "w": 411
+ },
+ "speaker-cristian-planas-wink": {
+  "anim_of": "speaker-cristian-planas",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 399,
+  "w": 411
+ },
+ "speaker-cristian-planas-yawn": {
+  "anim_of": "speaker-cristian-planas",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 399,
+  "w": 411
+ },
+ "speaker-dejan-menges": {
+  "edge": 575,
+  "eyes": [
+   224,
+   193,
+   491,
+   333
+  ],
+  "gaze": true,
+  "group": "speakers",
+  "h": 674,
+  "w": 707
+ },
+ "speaker-dejan-menges-ears": {
+  "anim_of": "speaker-dejan-menges",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 388,
+  "w": 407
+ },
+ "speaker-dejan-menges-gaze-00": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 674,
+  "w": 707
+ },
+ "speaker-dejan-menges-gaze-01": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 674,
+  "w": 707
+ },
+ "speaker-dejan-menges-gaze-02": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 674,
+  "w": 707
+ },
+ "speaker-dejan-menges-gaze-10": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 674,
+  "w": 707
+ },
+ "speaker-dejan-menges-gaze-11": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 674,
+  "w": 707
+ },
+ "speaker-dejan-menges-gaze-12": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 674,
+  "w": 707
+ },
+ "speaker-dejan-menges-gaze-20": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 674,
+  "w": 707
+ },
+ "speaker-dejan-menges-gaze-21": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 674,
+  "w": 707
+ },
+ "speaker-dejan-menges-gaze-22": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 674,
+  "w": 707
+ },
+ "speaker-dejan-menges-petted": {
+  "anim_of": "speaker-dejan-menges",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 388,
+  "w": 407
+ },
+ "speaker-dejan-menges-scratch": {
+  "anim_of": "speaker-dejan-menges",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 388,
+  "w": 407
+ },
+ "speaker-dejan-menges-sitting": {
+  "edge": null,
+  "eyes": null,
+  "group": "speakers-sitting",
+  "h": 640,
+  "w": 468
+ },
+ "speaker-dejan-menges-sneeze": {
+  "anim_of": "speaker-dejan-menges",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 388,
+  "w": 407
+ },
+ "speaker-dejan-menges-wink": {
+  "anim_of": "speaker-dejan-menges",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 388,
+  "w": 407
+ },
+ "speaker-dejan-menges-yawn": {
+  "anim_of": "speaker-dejan-menges",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 388,
+  "w": 407
+ },
+ "speaker-eating": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 583,
+  "w": 489
+ },
+ "speaker-happy": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 547,
+  "w": 494
+ },
+ "speaker-hiking": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 640,
+  "w": 509
+ },
+ "speaker-hungry": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 629,
+  "w": 472
+ },
+ "speaker-packing": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 640,
+  "w": 469
+ },
+ "speaker-paul-campbell": {
+  "edge": 575,
+  "eyes": [
+   198,
+   196,
+   568,
+   348
+  ],
+  "gaze": true,
+  "group": "speakers",
+  "h": 722,
+  "w": 771
+ },
+ "speaker-paul-campbell-ears": {
+  "anim_of": "speaker-paul-campbell",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 398,
+  "w": 425
+ },
+ "speaker-paul-campbell-gaze-00": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 722,
+  "w": 771
+ },
+ "speaker-paul-campbell-gaze-01": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 722,
+  "w": 771
+ },
+ "speaker-paul-campbell-gaze-02": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 722,
+  "w": 771
+ },
+ "speaker-paul-campbell-gaze-10": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 722,
+  "w": 771
+ },
+ "speaker-paul-campbell-gaze-11": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 722,
+  "w": 771
+ },
+ "speaker-paul-campbell-gaze-12": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 722,
+  "w": 771
+ },
+ "speaker-paul-campbell-gaze-20": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 722,
+  "w": 771
+ },
+ "speaker-paul-campbell-gaze-21": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 722,
+  "w": 771
+ },
+ "speaker-paul-campbell-gaze-22": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 722,
+  "w": 771
+ },
+ "speaker-paul-campbell-petted": {
+  "anim_of": "speaker-paul-campbell",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 398,
+  "w": 425
+ },
+ "speaker-paul-campbell-scratch": {
+  "anim_of": "speaker-paul-campbell",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 398,
+  "w": 425
+ },
+ "speaker-paul-campbell-sitting": {
+  "edge": null,
+  "eyes": null,
+  "group": "speakers-sitting",
+  "h": 640,
+  "w": 464
+ },
+ "speaker-paul-campbell-sneeze": {
+  "anim_of": "speaker-paul-campbell",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 398,
+  "w": 425
+ },
+ "speaker-paul-campbell-wink": {
+  "anim_of": "speaker-paul-campbell",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 398,
+  "w": 425
+ },
+ "speaker-paul-campbell-yawn": {
+  "anim_of": "speaker-paul-campbell",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 398,
+  "w": 425
+ },
+ "speaker-playing": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 640,
+  "w": 487
+ },
+ "speaker-predrag-radenkovic": {
+  "edge": 575,
+  "eyes": [
+   229,
+   117,
+   590,
+   425
+  ],
+  "gaze": true,
+  "group": "speakers",
+  "h": 682,
+  "w": 716
+ },
+ "speaker-predrag-radenkovic-ears": {
+  "anim_of": "speaker-predrag-radenkovic",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 396,
+  "w": 416
+ },
+ "speaker-predrag-radenkovic-gaze-00": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 682,
+  "w": 716
+ },
+ "speaker-predrag-radenkovic-gaze-01": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 682,
+  "w": 716
+ },
+ "speaker-predrag-radenkovic-gaze-02": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 682,
+  "w": 716
+ },
+ "speaker-predrag-radenkovic-gaze-10": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 682,
+  "w": 716
+ },
+ "speaker-predrag-radenkovic-gaze-11": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 682,
+  "w": 716
+ },
+ "speaker-predrag-radenkovic-gaze-12": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 682,
+  "w": 716
+ },
+ "speaker-predrag-radenkovic-gaze-20": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 682,
+  "w": 716
+ },
+ "speaker-predrag-radenkovic-gaze-21": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 682,
+  "w": 716
+ },
+ "speaker-predrag-radenkovic-gaze-22": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 682,
+  "w": 716
+ },
+ "speaker-predrag-radenkovic-petted": {
+  "anim_of": "speaker-predrag-radenkovic",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 396,
+  "w": 416
+ },
+ "speaker-predrag-radenkovic-scratch": {
+  "anim_of": "speaker-predrag-radenkovic",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 396,
+  "w": 416
+ },
+ "speaker-predrag-radenkovic-sitting": {
+  "edge": null,
+  "eyes": null,
+  "group": "speakers-sitting",
+  "h": 640,
+  "w": 441
+ },
+ "speaker-predrag-radenkovic-sneeze": {
+  "anim_of": "speaker-predrag-radenkovic",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 396,
+  "w": 416
+ },
+ "speaker-predrag-radenkovic-wink": {
+  "anim_of": "speaker-predrag-radenkovic",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 396,
+  "w": 416
+ },
+ "speaker-predrag-radenkovic-yawn": {
+  "anim_of": "speaker-predrag-radenkovic",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 396,
+  "w": 416
+ },
+ "speaker-roy-tomeij": {
+  "edge": 575,
+  "eyes": [
+   196,
+   187,
+   544,
+   394
+  ],
+  "gaze": true,
+  "group": "speakers",
+  "h": 715,
+  "w": 790
+ },
+ "speaker-roy-tomeij-ears": {
+  "anim_of": "speaker-roy-tomeij",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 372,
+  "w": 411
+ },
+ "speaker-roy-tomeij-gaze-00": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 715,
+  "w": 790
+ },
+ "speaker-roy-tomeij-gaze-01": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 715,
+  "w": 790
+ },
+ "speaker-roy-tomeij-gaze-02": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 715,
+  "w": 790
+ },
+ "speaker-roy-tomeij-gaze-10": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 715,
+  "w": 790
+ },
+ "speaker-roy-tomeij-gaze-11": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 715,
+  "w": 790
+ },
+ "speaker-roy-tomeij-gaze-12": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 715,
+  "w": 790
+ },
+ "speaker-roy-tomeij-gaze-20": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 715,
+  "w": 790
+ },
+ "speaker-roy-tomeij-gaze-21": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 715,
+  "w": 790
+ },
+ "speaker-roy-tomeij-gaze-22": {
+  "edge": 575,
+  "eyes": null,
+  "group": "gaze",
+  "h": 715,
+  "w": 790
+ },
+ "speaker-roy-tomeij-petted": {
+  "anim_of": "speaker-roy-tomeij",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 372,
+  "w": 411
+ },
+ "speaker-roy-tomeij-scratch": {
+  "anim_of": "speaker-roy-tomeij",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 372,
+  "w": 411
+ },
+ "speaker-roy-tomeij-sitting": {
+  "edge": null,
+  "eyes": null,
+  "group": "speakers-sitting",
+  "h": 640,
+  "w": 468
+ },
+ "speaker-roy-tomeij-sneeze": {
+  "anim_of": "speaker-roy-tomeij",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 372,
+  "w": 411
+ },
+ "speaker-roy-tomeij-wink": {
+  "anim_of": "speaker-roy-tomeij",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 372,
+  "w": 411
+ },
+ "speaker-roy-tomeij-yawn": {
+  "anim_of": "speaker-roy-tomeij",
+  "edge": 575,
+  "eyes": null,
+  "group": "anim",
+  "h": 372,
+  "w": 411
+ },
+ "speaker-sleeping": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 500,
+  "w": 608
+ },
+ "speaker-sulking": {
+  "edge": null,
+  "eyes": null,
+  "group": "goatchi",
+  "h": 592,
+  "w": 485
+ },
+ "standing": {
+  "edge": null,
+  "eyes": [
+   301,
+   156,
+   417,
+   259
+  ],
+  "group": "base",
+  "h": 640,
+  "w": 529
+ },
+ "sticker-beach": {
+  "edge": null,
+  "eyes": null,
+  "group": "stickers",
+  "h": 640,
+  "w": 574
+ },
+ "sticker-begova-corba": {
+  "edge": null,
+  "eyes": null,
+  "group": "stickers",
+  "h": 640,
+  "w": 540
+ },
+ "sticker-burek": {
+  "edge": null,
+  "eyes": null,
+  "group": "stickers",
+  "h": 604,
+  "w": 530
+ },
+ "sticker-cevapi": {
+  "edge": null,
+  "eyes": null,
+  "group": "stickers",
+  "h": 640,
+  "w": 514
+ },
+ "sticker-coder": {
+  "edge": null,
+  "eyes": [
+   151,
+   139,
+   406,
+   311
+  ],
+  "group": "stickers",
+  "h": 640,
+  "w": 543
+ },
+ "sticker-coder-ears": {
+  "anim_of": "sticker-coder",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.0181,
+  "w": 543
+ },
+ "sticker-coder-petted": {
+  "anim_of": "sticker-coder",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.0312,
+  "w": 543
+ },
+ "sticker-coder-scratch": {
+  "anim_of": "sticker-coder",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.1396,
+  "w": 543
+ },
+ "sticker-coder-sneeze": {
+  "anim_of": "sticker-coder",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "w": 543
+ },
+ "sticker-coder-stretch": {
+  "anim_of": "sticker-coder",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.3333,
+  "w": 543
+ },
+ "sticker-coder-tail": {
+  "anim_of": "sticker-coder",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.0164,
+  "w": 543
+ },
+ "sticker-cook": {
+  "edge": null,
+  "eyes": [
+   119,
+   169,
+   329,
+   298
+  ],
+  "group": "stickers",
+  "h": 640,
+  "w": 402
+ },
+ "sticker-cook-ears": {
+  "anim_of": "sticker-cook",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.142,
+  "w": 401
+ },
+ "sticker-cook-petted": {
+  "anim_of": "sticker-cook",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.1518,
+  "w": 402
+ },
+ "sticker-cook-scratch": {
+  "anim_of": "sticker-cook",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.4611,
+  "w": 402
+ },
+ "sticker-cook-sneeze": {
+  "anim_of": "sticker-cook",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.1479,
+  "w": 402
+ },
+ "sticker-cook-stretch": {
+  "anim_of": "sticker-cook",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.7782,
+  "w": 402
+ },
+ "sticker-cook-tail": {
+  "anim_of": "sticker-cook",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.1362,
+  "w": 402
+ },
+ "sticker-fildzan": {
+  "edge": null,
+  "eyes": null,
+  "group": "stickers",
+  "h": 640,
+  "w": 507
+ },
+ "sticker-goat": {
+  "edge": null,
+  "eyes": null,
+  "group": "stickers",
+  "h": 640,
+  "w": 482
+ },
+ "sticker-goat-statue": {
+  "edge": null,
+  "eyes": null,
+  "group": "stickers",
+  "h": 640,
+  "w": 412
+ },
+ "sticker-grah": {
+  "edge": null,
+  "eyes": null,
+  "group": "stickers",
+  "h": 612,
+  "w": 509
+ },
+ "sticker-hidden": {
+  "edge": null,
+  "eyes": [
+   145,
+   125,
+   395,
+   275
+  ],
+  "group": "stickers",
+  "h": 640,
+  "w": 493
+ },
+ "sticker-hidden-ears": {
+  "anim_of": "sticker-hidden",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.0793,
+  "w": 493
+ },
+ "sticker-hidden-petted": {
+  "anim_of": "sticker-hidden",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.0468,
+  "w": 493
+ },
+ "sticker-hidden-scratch": {
+  "anim_of": "sticker-hidden",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.0432,
+  "w": 493
+ },
+ "sticker-hidden-sneeze": {
+  "anim_of": "sticker-hidden",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.0793,
+  "w": 493
+ },
+ "sticker-hidden-wink": {
+  "anim_of": "sticker-hidden",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.0468,
+  "w": 493
+ },
+ "sticker-hidden-yawn": {
+  "anim_of": "sticker-hidden",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.0505,
+  "w": 492
+ },
+ "sticker-hike": {
+  "edge": null,
+  "eyes": null,
+  "group": "stickers",
+  "h": 640,
+  "w": 513
+ },
+ "sticker-host": {
+  "edge": null,
+  "eyes": [
+   139,
+   128,
+   405,
+   290
+  ],
+  "group": "stickers",
+  "h": 640,
+  "w": 494
+ },
+ "sticker-host-ears": {
+  "anim_of": "sticker-host",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.0601,
+  "w": 494
+ },
+ "sticker-host-petted": {
+  "anim_of": "sticker-host",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.0565,
+  "w": 494
+ },
+ "sticker-host-scratch": {
+  "anim_of": "sticker-host",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.2155,
+  "w": 494
+ },
+ "sticker-host-sneeze": {
+  "anim_of": "sticker-host",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.1025,
+  "w": 494
+ },
+ "sticker-host-stretch": {
+  "anim_of": "sticker-host",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.47,
+  "w": 494
+ },
+ "sticker-host-tail": {
+  "anim_of": "sticker-host",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.0989,
+  "w": 495
+ },
+ "sticker-hurmasice": {
+  "edge": null,
+  "eyes": null,
+  "group": "stickers",
+  "h": 591,
+  "w": 491
+ },
+ "sticker-korzo": {
+  "edge": null,
+  "eyes": null,
+  "group": "stickers",
+  "h": 484,
+  "w": 490
+ },
+ "sticker-krompirusa": {
+  "edge": null,
+  "eyes": null,
+  "group": "stickers",
+  "h": 474,
+  "w": 533
+ },
+ "sticker-neolithic": {
+  "edge": null,
+  "eyes": null,
+  "group": "stickers",
+  "h": 478,
+  "w": 378
+ },
+ "sticker-old-town": {
+  "edge": null,
+  "eyes": null,
+  "group": "stickers",
+  "h": 505,
+  "w": 535
+ },
+ "sticker-pannonian-sea": {
+  "edge": null,
+  "eyes": null,
+  "group": "stickers",
+  "h": 640,
+  "w": 514
+ },
+ "sticker-pirate": {
+  "edge": null,
+  "eyes": [
+   125,
+   154,
+   241,
+   279
+  ],
+  "group": "stickers",
+  "h": 640,
+  "w": 447
+ },
+ "sticker-pirate-ears": {
+  "anim_of": "sticker-pirate",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.2185,
+  "w": 447
+ },
+ "sticker-pirate-petted": {
+  "anim_of": "sticker-pirate",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.2373,
+  "w": 447
+ },
+ "sticker-pirate-scratch": {
+  "anim_of": "sticker-pirate",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.2599,
+  "w": 446
+ },
+ "sticker-pirate-sneeze": {
+  "anim_of": "sticker-pirate",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.113,
+  "w": 447
+ },
+ "sticker-pirate-stretch": {
+  "anim_of": "sticker-pirate",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.6591,
+  "w": 447
+ },
+ "sticker-pirate-tail": {
+  "anim_of": "sticker-pirate",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.2034,
+  "w": 447
+ },
+ "sticker-punjene-paprike": {
+  "edge": null,
+  "eyes": null,
+  "group": "stickers",
+  "h": 612,
+  "w": 494
+ },
+ "sticker-salt": {
+  "edge": null,
+  "eyes": null,
+  "group": "stickers",
+  "h": 640,
+  "w": 502
+ },
+ "sticker-salt-lakes": {
+  "edge": null,
+  "eyes": null,
+  "group": "stickers",
+  "h": 640,
+  "w": 619
+ },
+ "sticker-sarma": {
+  "edge": null,
+  "eyes": null,
+  "group": "stickers",
+  "h": 640,
+  "w": 559
+ },
+ "sticker-sirnica": {
+  "edge": null,
+  "eyes": null,
+  "group": "stickers",
+  "h": 494,
+  "w": 397
+ },
+ "sticker-speaker": {
+  "edge": null,
+  "eyes": [
+   134,
+   110,
+   399,
+   314
+  ],
+  "group": "stickers",
+  "h": 640,
+  "w": 511
+ },
+ "sticker-speaker-ears": {
+  "anim_of": "sticker-speaker",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.0864,
+  "w": 512
+ },
+ "sticker-speaker-petted": {
+  "anim_of": "sticker-speaker",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.0695,
+  "w": 511
+ },
+ "sticker-speaker-scratch": {
+  "anim_of": "sticker-speaker",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.1492,
+  "w": 510
+ },
+ "sticker-speaker-sneeze": {
+  "anim_of": "sticker-speaker",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.061,
+  "w": 510
+ },
+ "sticker-speaker-stretch": {
+  "anim_of": "sticker-speaker",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.3915,
+  "w": 511
+ },
+ "sticker-speaker-tail": {
+  "anim_of": "sticker-speaker",
+  "edge": null,
+  "eyes": null,
+  "group": "anim",
+  "h": 640,
+  "scale": 1.0712,
+  "w": 511
+ },
+ "sticker-tufahija": {
+  "edge": null,
+  "eyes": null,
+  "group": "stickers",
+  "h": 640,
+  "w": 503
+ },
+ "sticker-zeljanica": {
+  "edge": null,
+  "eyes": null,
+  "group": "stickers",
+  "h": 486,
+  "w": 531
+ },
+ "waving": {
+  "edge": null,
+  "eyes": [
+   130,
+   184,
+   333,
+   301
+  ],
+  "group": "base",
+  "h": 640,
+  "w": 437
+ }
+}

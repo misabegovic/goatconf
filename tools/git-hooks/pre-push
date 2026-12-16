@@ -1,0 +1,35 @@
+#!/usr/bin/env bash
+# The pre-push hook: the local CI must pass before anything leaves this machine.
+#
+# GoatConf has no remote CI, and every push to main that changes site/
+# publishes goatconf.com, so this is the gate: the full tools/ci-local.sh.
+# A push that only deletes a branch carries nothing to check and skips it.
+#
+# tools/setup-local.sh installs it. By hand:
+#   ln -s ../../tools/git-hooks/pre-push .git/hooks/pre-push
+
+set -euo pipefail
+
+cd "$(git rev-parse --show-toplevel)"
+
+# stdin gives "<local ref> <local sha> <remote ref> <remote sha>" per ref
+# being pushed; a delete has an all-zero local sha.
+pushes_content=no
+while read -r _local_ref local_sha remote_ref _remote_sha; do
+  [ -z "${remote_ref:-}" ] && continue
+  case "$local_sha" in *[!0]*) pushes_content=yes ;; esac
+done
+[ "$pushes_content" = yes ] || exit 0
+
+echo "# pre-push: running tools/ci-local.sh" >&2
+if ! bash tools/ci-local.sh >&2; then
+  cat >&2 <<MSG
+
+✗ Push refused: tools/ci-local.sh failed.
+
+  Fix the step it named and push again. There is no remote CI to
+  catch it later; this is the gate.
+
+MSG
+  exit 1
+fi

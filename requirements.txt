@@ -1,0 +1,2 @@
+# What the site's generators need (tools/site.py and the tools it runs).
+pyyaml

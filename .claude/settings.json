@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 tools/site.py:*)",
+      "Bash(bash tools/ci-local.sh:*)"
+    ]
+  },
+  "env": {
+    "IMPECCABLE_NO_UPDATE_CHECK": "1",
+    "IMPECCABLE_NO_TELEMETRY": "1"
+  }
+}

@@ -1,0 +1,14 @@
+-r requirements.txt
+
+# Tests: tests/ is run by tools/ci-local.sh, in the venv
+# tools/setup-local.sh creates.
+pytest
+
+# Asset tools: tools/brand.py lettering (fontTools reads the display face
+# to write the seal's lettering as outlines), tools/fonts.py (fontTools and
+# brotli trim the display face to what the site uses) and tools/images.py
+# and tools/goat_atlas.py (Pillow writes the WebP copies and the goat's
+# sprite sheets).
+fonttools
+brotli
+pillow
